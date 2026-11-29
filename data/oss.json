@@ -2,9 +2,9 @@
  {
   "owner": "meshery",
   "repo": "meshery",
-  "title": "fix(server): return error when database open fails",
+  "title": "fix(server): return database initialization errors instead of a nil handler",
   "url": "https://github.com/meshery/meshery/pull/24597",
-  "state": "open",
+  "state": "merged",
   "date": "2026-11-29"
  },
  {

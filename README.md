@@ -25,14 +25,14 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,500 commit
 - **Write the invariant down, then test it.** Enfeoff states six rules and the on-chain program checks every one of them on every spend.
 - **Ship something you can click.** Many of the projects below have a live demo you can try.
 
-**This week:** <!--AUTO:this_week:start-->82 commits across 9 repositories and 20 pull requests, mostly in **bell** (53), **Saans** (17) and **meshery/meshery** (3).<!--AUTO:this_week:end-->
+**This week:** <!--AUTO:this_week:start-->84 commits across 9 repositories and 20 pull requests, mostly in **bell** (53), **Saans** (17) and **meshery/meshery** (5).<!--AUTO:this_week:end-->
 
 | | |
 | :-- | :-- |
 | **Focus** | AI evaluation, agent security, resilient payments |
 | **Studying** | Production Engineering with a minor in Computer Science, NIT Tiruchirappalli |
 | **Club** | Blockchain developer at SPIDER R&D, NIT Trichy |
-| **Open source** | <!--AUTO:oss_row:start-->26 merged pull requests across Meshery, Blowhorn, keploy, Kestra, x402 and Hermes Agent<!--AUTO:oss_row:end--> |
+| **Open source** | <!--AUTO:oss_row:start-->27 merged pull requests across Meshery, Blowhorn, keploy, Kestra, x402 and Hermes Agent<!--AUTO:oss_row:end--> |
 
 <!--AUTO:spotlight:start-->
 > **Project spotlight, changes daily:** [Cairnquill](https://github.com/Shikhyy/cairnquill)
@@ -164,7 +164,7 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
     <td align="center" width="16%">
       <a href="https://github.com/meshery/meshery/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/meshery.png?size=160" width="56" height="56" alt="Meshery"></a><br>
       <b>Meshery</b><br>
-      <sub>12 merged, 5 open</sub>
+      <sub>13 merged, 4 open</sub>
     </td>
     <td align="center" width="16%">
       <a href="https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/NousResearch.png?size=160" width="56" height="56" alt="Hermes Agent"></a><br>
@@ -210,7 +210,7 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <!--AUTO:oss_prs:start-->
 **Latest activity**
 
-- **Open** since Nov 29: [fix(server): return error when database open fails](https://github.com/meshery/meshery/pull/24597) (Meshery)
+- **Merged** Nov 29: [fix(server): return database initialization errors instead of a nil handler](https://github.com/meshery/meshery/pull/24597) (Meshery)
 - **Open** since Nov 29: [plugin-catalog: add skill-lint, a read-only static linter for Hermes skills](https://github.com/NousResearch/hermes-agent/pull/161371) (Hermes Agent)
 - **Open** since Nov 26: [remediation: treat an empty decisionMatches list like an omitted one](https://github.com/karmada-io/karmada/pull/8125) (karmada-io)
 - **Open** since Nov 25: [fix(config): prevent Viper GetKey panic on missing or non-string values](https://github.com/meshery/meshkit/pull/1197) (Meshery)
@@ -222,7 +222,7 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <br>
 
 **Meshery**
-- [fix(server): return error when database open fails](https://github.com/meshery/meshery/pull/24597) (meshery, open since Nov 29)
+- [fix(server): return database initialization errors instead of a nil handler](https://github.com/meshery/meshery/pull/24597) (meshery, merged Nov 29)
 - [fix(config): prevent Viper GetKey panic on missing or non-string values](https://github.com/meshery/meshkit/pull/1197) (meshkit, open since Nov 25)
 - [fix(server): add timeout and tracing transport to remote auth client](https://github.com/meshery/meshery/pull/24351) (meshery, open since Nov 25)
 - [fix(registry): guard SourceURL length before indexing version](https://github.com/meshery/meshkit/pull/1187) (meshkit, open since Nov 23)
