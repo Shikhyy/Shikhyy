@@ -19,13 +19,13 @@
 
 I build software that handles money or untrusted input, and then I try to break it. Most of my repos started as hackathon or challenge entries. The ones I keep going back to ask the same question: what should a program be allowed to do when it can't be sure who told it to?
 
-In the last year that has meant <!--AUTO:about_numbers:start-->over 3,500 commits and 51 original repositories<!--AUTO:about_numbers:end-->, from payment agents and prompt-injection scanners to a benchmark for exchange code. A few habits show up in all of them:
+In the last year that has meant <!--AUTO:about_numbers:start-->over 3,500 commits and 52 original repositories<!--AUTO:about_numbers:end-->, from payment agents and prompt-injection scanners to a benchmark for exchange code. A few habits show up in all of them:
 
 - **Measure instead of claiming.** OrderBook-DST has 329 real trials with confidence intervals. Lineage's attack lab runs *your* attack against the real engine.
 - **Write the invariant down, then test it.** Enfeoff states six rules and the on-chain program checks every one of them on every spend.
 - **Ship something you can click.** Many of the projects below have a live demo you can try.
 
-**This week:** <!--AUTO:this_week:start-->88 commits across 8 repositories and 18 pull requests, mostly in **bell** (53), **Saans** (21) and **meshery/meshery** (4).<!--AUTO:this_week:end-->
+**This week:** <!--AUTO:this_week:start-->82 commits across 9 repositories and 20 pull requests, mostly in **bell** (53), **Saans** (17) and **meshery/meshery** (3).<!--AUTO:this_week:end-->
 
 | | |
 | :-- | :-- |
@@ -35,8 +35,8 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,500 commit
 | **Open source** | <!--AUTO:oss_row:start-->26 merged pull requests across Meshery, Blowhorn, keploy, Kestra, x402 and Hermes Agent<!--AUTO:oss_row:end--> |
 
 <!--AUTO:spotlight:start-->
-> **Project spotlight, changes daily:** [OrderBook-DST](https://github.com/Shikhyy/orderbook-dst)
-> Its tasks are modelled on real failures: Knight Capital's roughly $440M loss in 2012, FTX and Alameda in 2022, and the LME nickel halt the same year.
+> **Project spotlight, changes daily:** [Cairnquill](https://github.com/Shikhyy/cairnquill)
+> It doesn't trust its own model. Every number the LLM drafts is re-checked by deterministic SQL against the evidence, and one invented figure blocks the whole draft.
 
 <!--AUTO:spotlight:end-->
 
@@ -162,14 +162,19 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <table>
   <tr>
     <td align="center" width="16%">
+      <a href="https://github.com/meshery/meshery/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/meshery.png?size=160" width="56" height="56" alt="Meshery"></a><br>
+      <b>Meshery</b><br>
+      <sub>12 merged, 5 open</sub>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/NousResearch.png?size=160" width="56" height="56" alt="Hermes Agent"></a><br>
+      <b>Hermes Agent</b><br>
+      <sub>1 merged, 4 open</sub>
+    </td>
+    <td align="center" width="16%">
       <a href="https://github.com/karmada-io/karmada/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/karmada-io.png?size=160" width="56" height="56" alt="karmada-io"></a><br>
       <b>karmada-io</b><br>
       <sub>3 open</sub>
-    </td>
-    <td align="center" width="16%">
-      <a href="https://github.com/meshery/meshkit/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/meshery.png?size=160" width="56" height="56" alt="Meshery"></a><br>
-      <b>Meshery</b><br>
-      <sub>12 merged, 4 open</sub>
     </td>
     <td align="center" width="16%">
       <a href="https://github.com/blowhorn-ai/tells/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/blowhorn-ai.png?size=160" width="56" height="56" alt="Blowhorn"></a><br>
@@ -185,11 +190,6 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
       <a href="https://github.com/x402-foundation/x402/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/x402-foundation.png?size=160" width="56" height="56" alt="x402"></a><br>
       <b>x402</b><br>
       <sub>2 merged, 2 open</sub>
-    </td>
-    <td align="center" width="16%">
-      <a href="https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/NousResearch.png?size=160" width="56" height="56" alt="Hermes Agent"></a><br>
-      <b>Hermes Agent</b><br>
-      <sub>1 merged, 3 open</sub>
     </td>
   </tr>
 </table>
@@ -210,26 +210,22 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <!--AUTO:oss_prs:start-->
 **Latest activity**
 
+- **Open** since Nov 29: [fix(server): return error when database open fails](https://github.com/meshery/meshery/pull/24597) (Meshery)
+- **Open** since Nov 29: [plugin-catalog: add skill-lint, a read-only static linter for Hermes skills](https://github.com/NousResearch/hermes-agent/pull/161371) (Hermes Agent)
 - **Open** since Nov 26: [remediation: treat an empty decisionMatches list like an omitted one](https://github.com/karmada-io/karmada/pull/8125) (karmada-io)
-- **Open** since Nov 25: [fix(config): avoid panic in Viper GetKey for missing or non-string keys](https://github.com/meshery/meshkit/pull/1197) (Meshery)
+- **Open** since Nov 25: [fix(config): prevent Viper GetKey panic on missing or non-string values](https://github.com/meshery/meshkit/pull/1197) (Meshery)
 - **Open** since Nov 25: [fix(server): add timeout and tracing transport to remote auth client](https://github.com/meshery/meshery/pull/24351) (Meshery)
 - **Open** since Nov 25: [karmadactl token: reject a negative --ttl and fix the delete error message](https://github.com/karmada-io/karmada/pull/8120) (karmada-io)
-- **Merged** Nov 24: [ci: update GitHub Actions to their latest versions](https://github.com/blowhorn-ai/tells/pull/95) (Blowhorn)
-- **Merged** Nov 24: [ci(site): guard the Enlist control and a Coming soon split on the home page](https://github.com/blowhorn-ai/blowhorn-site/pull/737) (Blowhorn)
 
 <details>
-<summary>All pull requests by project (43)</summary>
+<summary>All pull requests by project (45)</summary>
 <br>
 
-**karmada-io**
-- [remediation: treat an empty decisionMatches list like an omitted one](https://github.com/karmada-io/karmada/pull/8125) (open since Nov 26)
-- [karmadactl token: reject a negative --ttl and fix the delete error message](https://github.com/karmada-io/karmada/pull/8120) (open since Nov 25)
-- [Fix panic in RetainServiceAccountFields for secret entries without a name](https://github.com/karmada-io/karmada/pull/8114) (open since Nov 23)
-
 **Meshery**
-- [fix(config): avoid panic in Viper GetKey for missing or non-string keys](https://github.com/meshery/meshkit/pull/1197) (meshkit, open since Nov 25)
+- [fix(server): return error when database open fails](https://github.com/meshery/meshery/pull/24597) (meshery, open since Nov 29)
+- [fix(config): prevent Viper GetKey panic on missing or non-string values](https://github.com/meshery/meshkit/pull/1197) (meshkit, open since Nov 25)
 - [fix(server): add timeout and tracing transport to remote auth client](https://github.com/meshery/meshery/pull/24351) (meshery, open since Nov 25)
-- [fix(registry): guard SourceURL version index against out-of-bounds panic](https://github.com/meshery/meshkit/pull/1187) (meshkit, open since Nov 23)
+- [fix(registry): guard SourceURL length before indexing version](https://github.com/meshery/meshkit/pull/1187) (meshkit, open since Nov 23)
 - [fix(server): harden provider package download and atomic extraction](https://github.com/meshery/meshery/pull/23574) (meshery, merged Nov 23)
 - [fix(server): contain panics in HTTP handlers and auto-registration](https://github.com/meshery/meshery/pull/23988) (meshery, merged Nov 20)
 - [docs: condense AGENTS.md and relocate detail to documentation](https://github.com/meshery/meshery/pull/23923) (meshery, open since Nov 18)
@@ -243,6 +239,18 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 - [\[Server\]\[mesheryctl\] Fix typos in user-facing error and log messages](https://github.com/meshery/meshery/pull/23546) (meshery, merged Nov 14)
 - [\[Server\] Return 404 when deleting a performance profile that does not exist](https://github.com/meshery/meshery/pull/23544) (meshery, merged Nov 14)
 - [Introduction - Shikhar Verma](https://github.com/meshery/meshery/pull/23495) (meshery, merged Nov 13)
+
+**Hermes Agent**
+- [plugin-catalog: add skill-lint, a read-only static linter for Hermes skills](https://github.com/NousResearch/hermes-agent/pull/161371) (open since Nov 29)
+- [fix(desktop): recover sessions on canonical not_found](https://github.com/NousResearch/hermes-agent/pull/152829) (open since Nov 10)
+- [fix(telegram): reject unverifiable media before unbounded download](https://github.com/NousResearch/hermes-agent/pull/152811) (open since Nov 10)
+- [feat(catalog): add chronos speculative reasoning plugin](https://github.com/NousResearch/hermes-agent/pull/150020) (merged Nov 10)
+- [fix(local_runtime): defer psutil import and guard conftest process reap](https://github.com/NousResearch/hermes-agent/pull/150315) (open since Nov 6)
+
+**karmada-io**
+- [remediation: treat an empty decisionMatches list like an omitted one](https://github.com/karmada-io/karmada/pull/8125) (open since Nov 26)
+- [karmadactl token: reject a negative --ttl and fix the delete error message](https://github.com/karmada-io/karmada/pull/8120) (open since Nov 25)
+- [Fix panic in RetainServiceAccountFields for secret entries without a name](https://github.com/karmada-io/karmada/pull/8114) (open since Nov 23)
 
 **Blowhorn**
 - [ci: update GitHub Actions to their latest versions](https://github.com/blowhorn-ai/tells/pull/95) (tells, merged Nov 24)
@@ -266,12 +274,6 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 - [feat(evm): add Circle USDC as the default stablecoin on eight networks](https://github.com/x402-foundation/x402/pull/4337) (merged Nov 20)
 - [fix(python): give back the FacilitatorWeb3Signer nonce when a send fails](https://github.com/x402-foundation/x402/pull/4313) (merged Nov 19)
 - [docs(specs): state the minimum remaining validity for exact EVM validBefore](https://github.com/x402-foundation/x402/pull/4307) (open since Nov 17)
-
-**Hermes Agent**
-- [fix(desktop): recover sessions on canonical not_found](https://github.com/NousResearch/hermes-agent/pull/152829) (open since Nov 10)
-- [fix(telegram): reject unverifiable media before unbounded download](https://github.com/NousResearch/hermes-agent/pull/152811) (open since Nov 10)
-- [feat(catalog): add chronos speculative reasoning plugin](https://github.com/NousResearch/hermes-agent/pull/150020) (merged Nov 10)
-- [fix(local_runtime): defer psutil import and guard conftest process reap](https://github.com/NousResearch/hermes-agent/pull/150315) (open since Nov 6)
 
 **Kestra**
 - [fix(ci): skip blueprint indexing when DOC_INDEXING_WEBHOOK is unset](https://github.com/kestra-io/blueprints/pull/4619) (blueprints, merged Nov 4)
@@ -360,5 +362,5 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <br>
 
 <p align="center">
-  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-11-28 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
+  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-11-29 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
 </p>

@@ -1,5 +1,21 @@
 [
  {
+  "owner": "meshery",
+  "repo": "meshery",
+  "title": "fix(server): return error when database open fails",
+  "url": "https://github.com/meshery/meshery/pull/24597",
+  "state": "open",
+  "date": "2026-11-29"
+ },
+ {
+  "owner": "NousResearch",
+  "repo": "hermes-agent",
+  "title": "plugin-catalog: add skill-lint, a read-only static linter for Hermes skills",
+  "url": "https://github.com/NousResearch/hermes-agent/pull/161371",
+  "state": "open",
+  "date": "2026-11-29"
+ },
+ {
   "owner": "karmada-io",
   "repo": "karmada",
   "title": "remediation: treat an empty decisionMatches list like an omitted one",
@@ -10,7 +26,7 @@
  {
   "owner": "meshery",
   "repo": "meshkit",
-  "title": "fix(config): avoid panic in Viper GetKey for missing or non-string keys",
+  "title": "fix(config): prevent Viper GetKey panic on missing or non-string values",
   "url": "https://github.com/meshery/meshkit/pull/1197",
   "state": "open",
   "date": "2026-11-25"
@@ -50,7 +66,7 @@
  {
   "owner": "meshery",
   "repo": "meshkit",
-  "title": "fix(registry): guard SourceURL version index against out-of-bounds panic",
+  "title": "fix(registry): guard SourceURL length before indexing version",
   "url": "https://github.com/meshery/meshkit/pull/1187",
   "state": "open",
   "date": "2026-11-23"
