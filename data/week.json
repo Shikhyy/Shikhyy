@@ -1,27 +1,27 @@
 {
- "commits": 84,
- "prs": 20,
- "repos": 9,
+ "commits": 51,
+ "prs": 15,
+ "repos": 7,
  "top": [
   [
    "Shikhyy/bell",
-   53
+   28
   ],
   [
    "Shikhyy/Saans",
-   17
+   15
   ],
   [
    "meshery/meshery",
-   5
+   4
   ],
   [
-   "Shikhyy/Joltide",
-   3
+   "Shikhyy/hermes-skill-lint",
+   1
   ],
   [
-   "keploy/keploy",
-   2
+   "Shikhyy/sentinyx",
+   1
   ]
  ]
 }
