@@ -1,18 +1,18 @@
 [
  {
+  "owner": "NousResearch",
+  "repo": "hermes-agent",
+  "title": "plugin-catalog: add skill-lint, a read-only static linter for Hermes skills",
+  "url": "https://github.com/NousResearch/hermes-agent/pull/161371",
+  "state": "merged",
+  "date": "2026-11-30"
+ },
+ {
   "owner": "meshery",
   "repo": "meshery",
   "title": "fix(server): return database initialization errors instead of a nil handler",
   "url": "https://github.com/meshery/meshery/pull/24597",
   "state": "merged",
-  "date": "2026-11-29"
- },
- {
-  "owner": "NousResearch",
-  "repo": "hermes-agent",
-  "title": "plugin-catalog: add skill-lint, a read-only static linter for Hermes skills",
-  "url": "https://github.com/NousResearch/hermes-agent/pull/161371",
-  "state": "open",
   "date": "2026-11-29"
  },
  {

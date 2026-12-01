@@ -19,24 +19,24 @@
 
 I build software that handles money or untrusted input, and then I try to break it. Most of my repos started as hackathon or challenge entries. The ones I keep going back to ask the same question: what should a program be allowed to do when it can't be sure who told it to?
 
-In the last year that has meant <!--AUTO:about_numbers:start-->over 3,500 commits and 52 original repositories<!--AUTO:about_numbers:end-->, from payment agents and prompt-injection scanners to a benchmark for exchange code. A few habits show up in all of them:
+In the last year that has meant <!--AUTO:about_numbers:start-->over 3,600 commits and 53 original repositories<!--AUTO:about_numbers:end-->, from payment agents and prompt-injection scanners to a benchmark for exchange code. A few habits show up in all of them:
 
 - **Measure instead of claiming.** OrderBook-DST has 329 real trials with confidence intervals. Lineage's attack lab runs *your* attack against the real engine.
 - **Write the invariant down, then test it.** Enfeoff states six rules and the on-chain program checks every one of them on every spend.
 - **Ship something you can click.** Many of the projects below have a live demo you can try.
 
-**This week:** <!--AUTO:this_week:start-->51 commits across 7 repositories and 15 pull requests, mostly in **bell** (28), **Saans** (15) and **meshery/meshery** (4).<!--AUTO:this_week:end-->
+**This week:** <!--AUTO:this_week:start-->33 commits across 9 repositories and 12 pull requests, mostly in **Saans** (14), **bell** (9) and **meshery/meshery** (4).<!--AUTO:this_week:end-->
 
 | | |
 | :-- | :-- |
 | **Focus** | AI evaluation, agent security, resilient payments |
 | **Studying** | Production Engineering with a minor in Computer Science, NIT Tiruchirappalli |
 | **Club** | Blockchain developer at SPIDER R&D, NIT Trichy |
-| **Open source** | <!--AUTO:oss_row:start-->27 merged pull requests across Meshery, Blowhorn, keploy, Kestra, x402 and Hermes Agent<!--AUTO:oss_row:end--> |
+| **Open source** | <!--AUTO:oss_row:start-->28 merged pull requests across Meshery, Blowhorn, keploy, Kestra, Hermes Agent and x402<!--AUTO:oss_row:end--> |
 
 <!--AUTO:spotlight:start-->
-> **Project spotlight, changes daily:** [wyrmline](https://github.com/Shikhyy/wyrmline)
-> Every core function is a single raw OpenCypher query, because supply-chain risk is fundamentally a graph problem.
+> **Project spotlight, changes daily:** [Nexus](https://github.com/Shikhyy/Nexus)
+> It is my biggest repo by commit count: a 3D human and AI co-evolution engine with a fleet of agents behind it.
 
 <!--AUTO:spotlight:end-->
 
@@ -162,14 +162,14 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <table>
   <tr>
     <td align="center" width="16%">
+      <a href="https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/NousResearch.png?size=160" width="56" height="56" alt="Hermes Agent"></a><br>
+      <b>Hermes Agent</b><br>
+      <sub>2 merged, 3 open</sub>
+    </td>
+    <td align="center" width="16%">
       <a href="https://github.com/meshery/meshery/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/meshery.png?size=160" width="56" height="56" alt="Meshery"></a><br>
       <b>Meshery</b><br>
       <sub>13 merged, 4 open</sub>
-    </td>
-    <td align="center" width="16%">
-      <a href="https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/NousResearch.png?size=160" width="56" height="56" alt="Hermes Agent"></a><br>
-      <b>Hermes Agent</b><br>
-      <sub>1 merged, 4 open</sub>
     </td>
     <td align="center" width="16%">
       <a href="https://github.com/karmada-io/karmada/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/karmada-io.png?size=160" width="56" height="56" alt="karmada-io"></a><br>
@@ -210,8 +210,8 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <!--AUTO:oss_prs:start-->
 **Latest activity**
 
+- **Merged** Nov 30: [plugin-catalog: add skill-lint, a read-only static linter for Hermes skills](https://github.com/NousResearch/hermes-agent/pull/161371) (Hermes Agent)
 - **Merged** Nov 29: [fix(server): return database initialization errors instead of a nil handler](https://github.com/meshery/meshery/pull/24597) (Meshery)
-- **Open** since Nov 29: [plugin-catalog: add skill-lint, a read-only static linter for Hermes skills](https://github.com/NousResearch/hermes-agent/pull/161371) (Hermes Agent)
 - **Open** since Nov 26: [remediation: treat an empty decisionMatches list like an omitted one](https://github.com/karmada-io/karmada/pull/8125) (karmada-io)
 - **Open** since Nov 25: [fix(config): prevent Viper GetKey panic on missing or non-string values](https://github.com/meshery/meshkit/pull/1197) (Meshery)
 - **Open** since Nov 25: [fix(server): add timeout and tracing transport to remote auth client](https://github.com/meshery/meshery/pull/24351) (Meshery)
@@ -220,6 +220,13 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <details>
 <summary>All pull requests by project (45)</summary>
 <br>
+
+**Hermes Agent**
+- [plugin-catalog: add skill-lint, a read-only static linter for Hermes skills](https://github.com/NousResearch/hermes-agent/pull/161371) (merged Nov 30)
+- [fix(desktop): recover sessions on canonical not_found](https://github.com/NousResearch/hermes-agent/pull/152829) (open since Nov 10)
+- [fix(telegram): reject unverifiable media before unbounded download](https://github.com/NousResearch/hermes-agent/pull/152811) (open since Nov 10)
+- [feat(catalog): add chronos speculative reasoning plugin](https://github.com/NousResearch/hermes-agent/pull/150020) (merged Nov 10)
+- [fix(local_runtime): defer psutil import and guard conftest process reap](https://github.com/NousResearch/hermes-agent/pull/150315) (open since Nov 6)
 
 **Meshery**
 - [fix(server): return database initialization errors instead of a nil handler](https://github.com/meshery/meshery/pull/24597) (meshery, merged Nov 29)
@@ -239,13 +246,6 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 - [\[Server\]\[mesheryctl\] Fix typos in user-facing error and log messages](https://github.com/meshery/meshery/pull/23546) (meshery, merged Nov 14)
 - [\[Server\] Return 404 when deleting a performance profile that does not exist](https://github.com/meshery/meshery/pull/23544) (meshery, merged Nov 14)
 - [Introduction - Shikhar Verma](https://github.com/meshery/meshery/pull/23495) (meshery, merged Nov 13)
-
-**Hermes Agent**
-- [plugin-catalog: add skill-lint, a read-only static linter for Hermes skills](https://github.com/NousResearch/hermes-agent/pull/161371) (open since Nov 29)
-- [fix(desktop): recover sessions on canonical not_found](https://github.com/NousResearch/hermes-agent/pull/152829) (open since Nov 10)
-- [fix(telegram): reject unverifiable media before unbounded download](https://github.com/NousResearch/hermes-agent/pull/152811) (open since Nov 10)
-- [feat(catalog): add chronos speculative reasoning plugin](https://github.com/NousResearch/hermes-agent/pull/150020) (merged Nov 10)
-- [fix(local_runtime): defer psutil import and guard conftest process reap](https://github.com/NousResearch/hermes-agent/pull/150315) (open since Nov 6)
 
 **karmada-io**
 - [remediation: treat an empty decisionMatches list like an omitted one](https://github.com/karmada-io/karmada/pull/8125) (open since Nov 26)
@@ -362,5 +362,5 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <br>
 
 <p align="center">
-  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-11-30 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
+  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-01 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
 </p>
