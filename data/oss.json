@@ -1,5 +1,29 @@
 [
  {
+  "owner": "blowhorn-ai",
+  "repo": "tells",
+  "title": "fix(ui): update the Expand all and Collapse all cursor when they disable",
+  "url": "https://github.com/blowhorn-ai/tells/pull/139",
+  "state": "merged",
+  "date": "2026-12-01"
+ },
+ {
+  "owner": "NousResearch",
+  "repo": "hermes-agent",
+  "title": "plugin-catalog: add context-lint, a read-only linter for Hermes context files",
+  "url": "https://github.com/NousResearch/hermes-agent/pull/162466",
+  "state": "open",
+  "date": "2026-12-01"
+ },
+ {
+  "owner": "NousResearch",
+  "repo": "hermes-agent",
+  "title": "plugin-catalog: bump skill-lint to 0.2.0",
+  "url": "https://github.com/NousResearch/hermes-agent/pull/162464",
+  "state": "open",
+  "date": "2026-12-01"
+ },
+ {
   "owner": "NousResearch",
   "repo": "hermes-agent",
   "title": "plugin-catalog: add skill-lint, a read-only static linter for Hermes skills",
@@ -26,7 +50,7 @@
  {
   "owner": "meshery",
   "repo": "meshkit",
-  "title": "fix(config): prevent Viper GetKey panic on missing or non-string values",
+  "title": "fix(config): prevent Viper GetKey panics on missing and non-string values",
   "url": "https://github.com/meshery/meshkit/pull/1197",
   "state": "open",
   "date": "2026-11-25"

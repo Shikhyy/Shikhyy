@@ -19,24 +19,24 @@
 
 I build software that handles money or untrusted input, and then I try to break it. Most of my repos started as hackathon or challenge entries. The ones I keep going back to ask the same question: what should a program be allowed to do when it can't be sure who told it to?
 
-In the last year that has meant <!--AUTO:about_numbers:start-->over 3,600 commits and 53 original repositories<!--AUTO:about_numbers:end-->, from payment agents and prompt-injection scanners to a benchmark for exchange code. A few habits show up in all of them:
+In the last year that has meant <!--AUTO:about_numbers:start-->over 3,600 commits and 54 original repositories<!--AUTO:about_numbers:end-->, from payment agents and prompt-injection scanners to a benchmark for exchange code. A few habits show up in all of them:
 
 - **Measure instead of claiming.** OrderBook-DST has 329 real trials with confidence intervals. Lineage's attack lab runs *your* attack against the real engine.
 - **Write the invariant down, then test it.** Enfeoff states six rules and the on-chain program checks every one of them on every spend.
 - **Ship something you can click.** Many of the projects below have a live demo you can try.
 
-**This week:** <!--AUTO:this_week:start-->33 commits across 9 repositories and 12 pull requests, mostly in **Saans** (14), **bell** (9) and **meshery/meshery** (4).<!--AUTO:this_week:end-->
+**This week:** <!--AUTO:this_week:start-->17 commits across 7 repositories and 13 pull requests, mostly in **bell** (9), **hermes-skill-lint** (2) and **meshery/meshery** (2).<!--AUTO:this_week:end-->
 
 | | |
 | :-- | :-- |
 | **Focus** | AI evaluation, agent security, resilient payments |
 | **Studying** | Production Engineering with a minor in Computer Science, NIT Tiruchirappalli |
 | **Club** | Blockchain developer at SPIDER R&D, NIT Trichy |
-| **Open source** | <!--AUTO:oss_row:start-->28 merged pull requests across Meshery, Blowhorn, keploy, Kestra, Hermes Agent and x402<!--AUTO:oss_row:end--> |
+| **Open source** | <!--AUTO:oss_row:start-->29 merged pull requests across Meshery, Blowhorn, keploy, Kestra, Hermes Agent and x402<!--AUTO:oss_row:end--> |
 
 <!--AUTO:spotlight:start-->
-> **Project spotlight, changes daily:** [Nexus](https://github.com/Shikhyy/Nexus)
-> It is my biggest repo by commit count: a 3D human and AI co-evolution engine with a fleet of agents behind it.
+> **Project spotlight, changes daily:** [GOSSIP](https://github.com/Shikhyy/GOSSIP)
+> You bet on an exact value on a Gaussian curve instead of yes or no, so a four-sigma surprise can pay around 1,000x.
 
 <!--AUTO:spotlight:end-->
 
@@ -162,9 +162,14 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <table>
   <tr>
     <td align="center" width="16%">
+      <a href="https://github.com/blowhorn-ai/tells/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/blowhorn-ai.png?size=160" width="56" height="56" alt="Blowhorn"></a><br>
+      <b>Blowhorn</b><br>
+      <sub>5 merged</sub>
+    </td>
+    <td align="center" width="16%">
       <a href="https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/NousResearch.png?size=160" width="56" height="56" alt="Hermes Agent"></a><br>
       <b>Hermes Agent</b><br>
-      <sub>2 merged, 3 open</sub>
+      <sub>2 merged, 5 open</sub>
     </td>
     <td align="center" width="16%">
       <a href="https://github.com/meshery/meshery/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/meshery.png?size=160" width="56" height="56" alt="Meshery"></a><br>
@@ -175,11 +180,6 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
       <a href="https://github.com/karmada-io/karmada/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/karmada-io.png?size=160" width="56" height="56" alt="karmada-io"></a><br>
       <b>karmada-io</b><br>
       <sub>3 open</sub>
-    </td>
-    <td align="center" width="16%">
-      <a href="https://github.com/blowhorn-ai/tells/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/blowhorn-ai.png?size=160" width="56" height="56" alt="Blowhorn"></a><br>
-      <b>Blowhorn</b><br>
-      <sub>4 merged</sub>
     </td>
     <td align="center" width="16%">
       <a href="https://github.com/keploy/keploy/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/keploy.png?size=160" width="56" height="56" alt="keploy"></a><br>
@@ -210,18 +210,27 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <!--AUTO:oss_prs:start-->
 **Latest activity**
 
+- **Merged** Dec 1: [fix(ui): update the Expand all and Collapse all cursor when they disable](https://github.com/blowhorn-ai/tells/pull/139) (Blowhorn)
+- **Open** since Dec 1: [plugin-catalog: add context-lint, a read-only linter for Hermes context files](https://github.com/NousResearch/hermes-agent/pull/162466) (Hermes Agent)
+- **Open** since Dec 1: [plugin-catalog: bump skill-lint to 0.2.0](https://github.com/NousResearch/hermes-agent/pull/162464) (Hermes Agent)
 - **Merged** Nov 30: [plugin-catalog: add skill-lint, a read-only static linter for Hermes skills](https://github.com/NousResearch/hermes-agent/pull/161371) (Hermes Agent)
 - **Merged** Nov 29: [fix(server): return database initialization errors instead of a nil handler](https://github.com/meshery/meshery/pull/24597) (Meshery)
 - **Open** since Nov 26: [remediation: treat an empty decisionMatches list like an omitted one](https://github.com/karmada-io/karmada/pull/8125) (karmada-io)
-- **Open** since Nov 25: [fix(config): prevent Viper GetKey panic on missing or non-string values](https://github.com/meshery/meshkit/pull/1197) (Meshery)
-- **Open** since Nov 25: [fix(server): add timeout and tracing transport to remote auth client](https://github.com/meshery/meshery/pull/24351) (Meshery)
-- **Open** since Nov 25: [karmadactl token: reject a negative --ttl and fix the delete error message](https://github.com/karmada-io/karmada/pull/8120) (karmada-io)
 
 <details>
-<summary>All pull requests by project (45)</summary>
+<summary>All pull requests by project (48)</summary>
 <br>
 
+**Blowhorn**
+- [fix(ui): update the Expand all and Collapse all cursor when they disable](https://github.com/blowhorn-ai/tells/pull/139) (tells, merged Dec 1)
+- [ci: update GitHub Actions to their latest versions](https://github.com/blowhorn-ai/tells/pull/95) (tells, merged Nov 24)
+- [ci(site): guard the Enlist control and a Coming soon split on the home page](https://github.com/blowhorn-ai/blowhorn-site/pull/737) (blowhorn-site, merged Nov 24)
+- [ci(security): pin remaining floating action tags to commit SHAs](https://github.com/blowhorn-ai/blowhorn-site/pull/624) (blowhorn-site, merged Nov 23)
+- [fix(verdict): treat timezone aliases as the same zone](https://github.com/blowhorn-ai/tells/pull/87) (tells, merged Nov 19)
+
 **Hermes Agent**
+- [plugin-catalog: add context-lint, a read-only linter for Hermes context files](https://github.com/NousResearch/hermes-agent/pull/162466) (open since Dec 1)
+- [plugin-catalog: bump skill-lint to 0.2.0](https://github.com/NousResearch/hermes-agent/pull/162464) (open since Dec 1)
 - [plugin-catalog: add skill-lint, a read-only static linter for Hermes skills](https://github.com/NousResearch/hermes-agent/pull/161371) (merged Nov 30)
 - [fix(desktop): recover sessions on canonical not_found](https://github.com/NousResearch/hermes-agent/pull/152829) (open since Nov 10)
 - [fix(telegram): reject unverifiable media before unbounded download](https://github.com/NousResearch/hermes-agent/pull/152811) (open since Nov 10)
@@ -230,7 +239,7 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 
 **Meshery**
 - [fix(server): return database initialization errors instead of a nil handler](https://github.com/meshery/meshery/pull/24597) (meshery, merged Nov 29)
-- [fix(config): prevent Viper GetKey panic on missing or non-string values](https://github.com/meshery/meshkit/pull/1197) (meshkit, open since Nov 25)
+- [fix(config): prevent Viper GetKey panics on missing and non-string values](https://github.com/meshery/meshkit/pull/1197) (meshkit, open since Nov 25)
 - [fix(server): add timeout and tracing transport to remote auth client](https://github.com/meshery/meshery/pull/24351) (meshery, open since Nov 25)
 - [fix(registry): guard SourceURL length before indexing version](https://github.com/meshery/meshkit/pull/1187) (meshkit, open since Nov 23)
 - [fix(server): harden provider package download and atomic extraction](https://github.com/meshery/meshery/pull/23574) (meshery, merged Nov 23)
@@ -251,12 +260,6 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 - [remediation: treat an empty decisionMatches list like an omitted one](https://github.com/karmada-io/karmada/pull/8125) (open since Nov 26)
 - [karmadactl token: reject a negative --ttl and fix the delete error message](https://github.com/karmada-io/karmada/pull/8120) (open since Nov 25)
 - [Fix panic in RetainServiceAccountFields for secret entries without a name](https://github.com/karmada-io/karmada/pull/8114) (open since Nov 23)
-
-**Blowhorn**
-- [ci: update GitHub Actions to their latest versions](https://github.com/blowhorn-ai/tells/pull/95) (tells, merged Nov 24)
-- [ci(site): guard the Enlist control and a Coming soon split on the home page](https://github.com/blowhorn-ai/blowhorn-site/pull/737) (blowhorn-site, merged Nov 24)
-- [ci(security): pin remaining floating action tags to commit SHAs](https://github.com/blowhorn-ai/blowhorn-site/pull/624) (blowhorn-site, merged Nov 23)
-- [fix(verdict): treat timezone aliases as the same zone](https://github.com/blowhorn-ai/tells/pull/87) (tells, merged Nov 19)
 
 **keploy**
 - [fix(templates): find an encoded placeholder after text of another width](https://github.com/keploy/keploy/pull/5390) (keploy, open since Nov 22)
@@ -362,5 +365,5 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <br>
 
 <p align="center">
-  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-01 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
+  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-02 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
 </p>
