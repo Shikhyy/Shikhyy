@@ -25,18 +25,18 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,600 commit
 - **Write the invariant down, then test it.** Enfeoff states six rules and the on-chain program checks every one of them on every spend.
 - **Ship something you can click.** Many of the projects below have a live demo you can try.
 
-**This week:** <!--AUTO:this_week:start-->17 commits across 7 repositories and 13 pull requests, mostly in **bell** (9), **hermes-skill-lint** (2) and **meshery/meshery** (2).<!--AUTO:this_week:end-->
+**This week:** <!--AUTO:this_week:start-->23 commits across 8 repositories and 13 pull requests, mostly in **meshery/meshkit** (6), **bell** (5) and **hermes-context-lint** (3).<!--AUTO:this_week:end-->
 
 | | |
 | :-- | :-- |
 | **Focus** | AI evaluation, agent security, resilient payments |
 | **Studying** | Production Engineering with a minor in Computer Science, NIT Tiruchirappalli |
 | **Club** | Blockchain developer at SPIDER R&D, NIT Trichy |
-| **Open source** | <!--AUTO:oss_row:start-->29 merged pull requests across Meshery, Blowhorn, keploy, Kestra, Hermes Agent and x402<!--AUTO:oss_row:end--> |
+| **Open source** | <!--AUTO:oss_row:start-->34 merged pull requests across Meshery, Blowhorn, Hermes Agent, keploy, Kestra and x402<!--AUTO:oss_row:end--> |
 
 <!--AUTO:spotlight:start-->
-> **Project spotlight, changes daily:** [GOSSIP](https://github.com/Shikhyy/GOSSIP)
-> You bet on an exact value on a Gaussian curve instead of yes or no, so a four-sigma surprise can pay around 1,000x.
+> **Project spotlight, changes daily:** [cobot-arm](https://github.com/Shikhyy/cobot-arm)
+> The 3D arm on its website is not an illustration. It is the project's own CAD export, assembled into six working axes.
 
 <!--AUTO:spotlight:end-->
 
@@ -162,19 +162,19 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <table>
   <tr>
     <td align="center" width="16%">
-      <a href="https://github.com/blowhorn-ai/tells/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/blowhorn-ai.png?size=160" width="56" height="56" alt="Blowhorn"></a><br>
-      <b>Blowhorn</b><br>
-      <sub>5 merged</sub>
+      <a href="https://github.com/meshery/meshkit/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/meshery.png?size=160" width="56" height="56" alt="Meshery"></a><br>
+      <b>Meshery</b><br>
+      <sub>16 merged, 7 open</sub>
     </td>
     <td align="center" width="16%">
       <a href="https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/NousResearch.png?size=160" width="56" height="56" alt="Hermes Agent"></a><br>
       <b>Hermes Agent</b><br>
-      <sub>2 merged, 5 open</sub>
+      <sub>4 merged, 4 open</sub>
     </td>
     <td align="center" width="16%">
-      <a href="https://github.com/meshery/meshery/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/meshery.png?size=160" width="56" height="56" alt="Meshery"></a><br>
-      <b>Meshery</b><br>
-      <sub>13 merged, 4 open</sub>
+      <a href="https://github.com/blowhorn-ai/tells/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/blowhorn-ai.png?size=160" width="56" height="56" alt="Blowhorn"></a><br>
+      <b>Blowhorn</b><br>
+      <sub>5 merged</sub>
     </td>
     <td align="center" width="16%">
       <a href="https://github.com/karmada-io/karmada/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/karmada-io.png?size=160" width="56" height="56" alt="karmada-io"></a><br>
@@ -210,34 +210,24 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <!--AUTO:oss_prs:start-->
 **Latest activity**
 
-- **Merged** Dec 1: [fix(ui): update the Expand all and Collapse all cursor when they disable](https://github.com/blowhorn-ai/tells/pull/139) (Blowhorn)
-- **Open** since Dec 1: [plugin-catalog: add context-lint, a read-only linter for Hermes context files](https://github.com/NousResearch/hermes-agent/pull/162466) (Hermes Agent)
-- **Open** since Dec 1: [plugin-catalog: bump skill-lint to 0.2.0](https://github.com/NousResearch/hermes-agent/pull/162464) (Hermes Agent)
-- **Merged** Nov 30: [plugin-catalog: add skill-lint, a read-only static linter for Hermes skills](https://github.com/NousResearch/hermes-agent/pull/161371) (Hermes Agent)
-- **Merged** Nov 29: [fix(server): return database initialization errors instead of a nil handler](https://github.com/meshery/meshery/pull/24597) (Meshery)
-- **Open** since Nov 26: [remediation: treat an empty decisionMatches list like an omitted one](https://github.com/karmada-io/karmada/pull/8125) (karmada-io)
+- **Merged** Dec 3: [fix(encoding): avoid JSON overwrite when unmarshaling into yaml.Node](https://github.com/meshery/meshkit/pull/1223) (Meshery)
+- **Merged** Dec 3: [fix(utils): use octal 0o777 mode in TarWriter.Compress](https://github.com/meshery/meshkit/pull/1222) (Meshery)
+- **Open** since Dec 3: [fix(server): drop inherited LoadBalancer fields when overriding broker service type](https://github.com/meshery/meshery/pull/24891) (Meshery)
+- **Open** since Dec 3: [docs(agents): point delegation references at agent/subagents/](https://github.com/NousResearch/hermes-agent/pull/163303) (Hermes Agent)
+- **Open** since Dec 2: [\[MeshSync\] Bracket IPv6 addresses in published Service URLs](https://github.com/meshery/meshsync/pull/662) (Meshery)
+- **Open** since Dec 2: [\[MeshSync\] Keep a Service's in-cluster URL when its external address is unreachable](https://github.com/meshery/meshsync/pull/661) (Meshery)
 
 <details>
-<summary>All pull requests by project (48)</summary>
+<summary>All pull requests by project (55)</summary>
 <br>
 
-**Blowhorn**
-- [fix(ui): update the Expand all and Collapse all cursor when they disable](https://github.com/blowhorn-ai/tells/pull/139) (tells, merged Dec 1)
-- [ci: update GitHub Actions to their latest versions](https://github.com/blowhorn-ai/tells/pull/95) (tells, merged Nov 24)
-- [ci(site): guard the Enlist control and a Coming soon split on the home page](https://github.com/blowhorn-ai/blowhorn-site/pull/737) (blowhorn-site, merged Nov 24)
-- [ci(security): pin remaining floating action tags to commit SHAs](https://github.com/blowhorn-ai/blowhorn-site/pull/624) (blowhorn-site, merged Nov 23)
-- [fix(verdict): treat timezone aliases as the same zone](https://github.com/blowhorn-ai/tells/pull/87) (tells, merged Nov 19)
-
-**Hermes Agent**
-- [plugin-catalog: add context-lint, a read-only linter for Hermes context files](https://github.com/NousResearch/hermes-agent/pull/162466) (open since Dec 1)
-- [plugin-catalog: bump skill-lint to 0.2.0](https://github.com/NousResearch/hermes-agent/pull/162464) (open since Dec 1)
-- [plugin-catalog: add skill-lint, a read-only static linter for Hermes skills](https://github.com/NousResearch/hermes-agent/pull/161371) (merged Nov 30)
-- [fix(desktop): recover sessions on canonical not_found](https://github.com/NousResearch/hermes-agent/pull/152829) (open since Nov 10)
-- [fix(telegram): reject unverifiable media before unbounded download](https://github.com/NousResearch/hermes-agent/pull/152811) (open since Nov 10)
-- [feat(catalog): add chronos speculative reasoning plugin](https://github.com/NousResearch/hermes-agent/pull/150020) (merged Nov 10)
-- [fix(local_runtime): defer psutil import and guard conftest process reap](https://github.com/NousResearch/hermes-agent/pull/150315) (open since Nov 6)
-
 **Meshery**
+- [fix(encoding): avoid JSON overwrite when unmarshaling into yaml.Node](https://github.com/meshery/meshkit/pull/1223) (meshkit, merged Dec 3)
+- [fix(utils): use octal 0o777 mode in TarWriter.Compress](https://github.com/meshery/meshkit/pull/1222) (meshkit, merged Dec 3)
+- [fix(server): drop inherited LoadBalancer fields when overriding broker service type](https://github.com/meshery/meshery/pull/24891) (meshery, open since Dec 3)
+- [\[MeshSync\] Bracket IPv6 addresses in published Service URLs](https://github.com/meshery/meshsync/pull/662) (meshsync, open since Dec 2)
+- [\[MeshSync\] Keep a Service's in-cluster URL when its external address is unreachable](https://github.com/meshery/meshsync/pull/661) (meshsync, open since Dec 2)
+- [fix(utils): detect YAML files shorter than 512 bytes](https://github.com/meshery/meshkit/pull/1224) (meshkit, merged Dec 2)
 - [fix(server): return database initialization errors instead of a nil handler](https://github.com/meshery/meshery/pull/24597) (meshery, merged Nov 29)
 - [fix(config): prevent Viper GetKey panics on missing and non-string values](https://github.com/meshery/meshkit/pull/1197) (meshkit, open since Nov 25)
 - [fix(server): add timeout and tracing transport to remote auth client](https://github.com/meshery/meshery/pull/24351) (meshery, open since Nov 25)
@@ -255,6 +245,23 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 - [\[Server\]\[mesheryctl\] Fix typos in user-facing error and log messages](https://github.com/meshery/meshery/pull/23546) (meshery, merged Nov 14)
 - [\[Server\] Return 404 when deleting a performance profile that does not exist](https://github.com/meshery/meshery/pull/23544) (meshery, merged Nov 14)
 - [Introduction - Shikhar Verma](https://github.com/meshery/meshery/pull/23495) (meshery, merged Nov 13)
+
+**Hermes Agent**
+- [docs(agents): point delegation references at agent/subagents/](https://github.com/NousResearch/hermes-agent/pull/163303) (open since Dec 3)
+- [plugin-catalog: add context-lint, a read-only linter for Hermes context files](https://github.com/NousResearch/hermes-agent/pull/162466) (merged Dec 2)
+- [plugin-catalog: bump skill-lint to 0.2.0](https://github.com/NousResearch/hermes-agent/pull/162464) (merged Dec 2)
+- [plugin-catalog: add skill-lint, a read-only static linter for Hermes skills](https://github.com/NousResearch/hermes-agent/pull/161371) (merged Nov 30)
+- [fix(desktop): recover sessions on canonical not_found](https://github.com/NousResearch/hermes-agent/pull/152829) (open since Nov 10)
+- [fix(telegram): reject unverifiable media before unbounded download](https://github.com/NousResearch/hermes-agent/pull/152811) (open since Nov 10)
+- [feat(catalog): add chronos speculative reasoning plugin](https://github.com/NousResearch/hermes-agent/pull/150020) (merged Nov 10)
+- [fix(local_runtime): defer psutil import and guard conftest process reap](https://github.com/NousResearch/hermes-agent/pull/150315) (open since Nov 6)
+
+**Blowhorn**
+- [fix(ui): update the Expand all and Collapse all cursor when they disable](https://github.com/blowhorn-ai/tells/pull/139) (tells, merged Dec 1)
+- [ci: update GitHub Actions to their latest versions](https://github.com/blowhorn-ai/tells/pull/95) (tells, merged Nov 24)
+- [ci(site): guard the Enlist control and a Coming soon split on the home page](https://github.com/blowhorn-ai/blowhorn-site/pull/737) (blowhorn-site, merged Nov 24)
+- [ci(security): pin remaining floating action tags to commit SHAs](https://github.com/blowhorn-ai/blowhorn-site/pull/624) (blowhorn-site, merged Nov 23)
+- [fix(verdict): treat timezone aliases as the same zone](https://github.com/blowhorn-ai/tells/pull/87) (tells, merged Nov 19)
 
 **karmada-io**
 - [remediation: treat an empty decisionMatches list like an omitted one](https://github.com/karmada-io/karmada/pull/8125) (open since Nov 26)
@@ -365,5 +372,5 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <br>
 
 <p align="center">
-  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-02 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
+  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-03 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
 </p>

@@ -1,26 +1,82 @@
 [
  {
-  "owner": "blowhorn-ai",
-  "repo": "tells",
-  "title": "fix(ui): update the Expand all and Collapse all cursor when they disable",
-  "url": "https://github.com/blowhorn-ai/tells/pull/139",
+  "owner": "meshery",
+  "repo": "meshkit",
+  "title": "fix(encoding): avoid JSON overwrite when unmarshaling into yaml.Node",
+  "url": "https://github.com/meshery/meshkit/pull/1223",
   "state": "merged",
-  "date": "2026-12-01"
+  "date": "2026-12-03"
+ },
+ {
+  "owner": "meshery",
+  "repo": "meshkit",
+  "title": "fix(utils): use octal 0o777 mode in TarWriter.Compress",
+  "url": "https://github.com/meshery/meshkit/pull/1222",
+  "state": "merged",
+  "date": "2026-12-03"
+ },
+ {
+  "owner": "meshery",
+  "repo": "meshery",
+  "title": "fix(server): drop inherited LoadBalancer fields when overriding broker service type",
+  "url": "https://github.com/meshery/meshery/pull/24891",
+  "state": "open",
+  "date": "2026-12-03"
+ },
+ {
+  "owner": "NousResearch",
+  "repo": "hermes-agent",
+  "title": "docs(agents): point delegation references at agent/subagents/",
+  "url": "https://github.com/NousResearch/hermes-agent/pull/163303",
+  "state": "open",
+  "date": "2026-12-03"
+ },
+ {
+  "owner": "meshery",
+  "repo": "meshsync",
+  "title": "[MeshSync] Bracket IPv6 addresses in published Service URLs",
+  "url": "https://github.com/meshery/meshsync/pull/662",
+  "state": "open",
+  "date": "2026-12-02"
+ },
+ {
+  "owner": "meshery",
+  "repo": "meshsync",
+  "title": "[MeshSync] Keep a Service's in-cluster URL when its external address is unreachable",
+  "url": "https://github.com/meshery/meshsync/pull/661",
+  "state": "open",
+  "date": "2026-12-02"
+ },
+ {
+  "owner": "meshery",
+  "repo": "meshkit",
+  "title": "fix(utils): detect YAML files shorter than 512 bytes",
+  "url": "https://github.com/meshery/meshkit/pull/1224",
+  "state": "merged",
+  "date": "2026-12-02"
  },
  {
   "owner": "NousResearch",
   "repo": "hermes-agent",
   "title": "plugin-catalog: add context-lint, a read-only linter for Hermes context files",
   "url": "https://github.com/NousResearch/hermes-agent/pull/162466",
-  "state": "open",
-  "date": "2026-12-01"
+  "state": "merged",
+  "date": "2026-12-02"
  },
  {
   "owner": "NousResearch",
   "repo": "hermes-agent",
   "title": "plugin-catalog: bump skill-lint to 0.2.0",
   "url": "https://github.com/NousResearch/hermes-agent/pull/162464",
-  "state": "open",
+  "state": "merged",
+  "date": "2026-12-02"
+ },
+ {
+  "owner": "blowhorn-ai",
+  "repo": "tells",
+  "title": "fix(ui): update the Expand all and Collapse all cursor when they disable",
+  "url": "https://github.com/blowhorn-ai/tells/pull/139",
+  "state": "merged",
   "date": "2026-12-01"
  },
  {

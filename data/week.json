@@ -1,27 +1,27 @@
 {
- "commits": 17,
+ "commits": 23,
  "prs": 13,
- "repos": 7,
+ "repos": 8,
  "top": [
   [
+   "meshery/meshkit",
+   6
+  ],
+  [
    "Shikhyy/bell",
-   9
+   5
+  ],
+  [
+   "Shikhyy/hermes-context-lint",
+   3
+  ],
+  [
+   "NousResearch/hermes-agent",
+   3
   ],
   [
    "Shikhyy/hermes-skill-lint",
    2
-  ],
-  [
-   "meshery/meshery",
-   2
-  ],
-  [
-   "Shikhyy/hermes-context-lint",
-   1
-  ],
-  [
-   "Shikhyy/evidence-miner",
-   1
   ]
  ]
 }
