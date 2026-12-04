@@ -17,8 +17,16 @@
  },
  {
   "owner": "meshery",
+  "repo": "meshkit",
+  "title": "fix(config): avoid panic in Viper.GetKey on missing or non-string keys",
+  "url": "https://github.com/meshery/meshkit/pull/1197",
+  "state": "merged",
+  "date": "2026-12-03"
+ },
+ {
+  "owner": "meshery",
   "repo": "meshery",
-  "title": "fix(server): drop inherited LoadBalancer fields when overriding broker service type",
+  "title": "fix(server): drop inherited LoadBalancer fields on non-LoadBalancer broker service overrides",
   "url": "https://github.com/meshery/meshery/pull/24891",
   "state": "open",
   "date": "2026-12-03"
@@ -102,14 +110,6 @@
   "url": "https://github.com/karmada-io/karmada/pull/8125",
   "state": "open",
   "date": "2026-11-26"
- },
- {
-  "owner": "meshery",
-  "repo": "meshkit",
-  "title": "fix(config): prevent Viper GetKey panics on missing and non-string values",
-  "url": "https://github.com/meshery/meshkit/pull/1197",
-  "state": "open",
-  "date": "2026-11-25"
  },
  {
   "owner": "meshery",

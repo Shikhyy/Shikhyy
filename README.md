@@ -25,18 +25,18 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,600 commit
 - **Write the invariant down, then test it.** Enfeoff states six rules and the on-chain program checks every one of them on every spend.
 - **Ship something you can click.** Many of the projects below have a live demo you can try.
 
-**This week:** <!--AUTO:this_week:start-->23 commits across 8 repositories and 13 pull requests, mostly in **meshery/meshkit** (6), **bell** (5) and **hermes-context-lint** (3).<!--AUTO:this_week:end-->
+**This week:** <!--AUTO:this_week:start-->23 commits across 8 repositories and 12 pull requests, mostly in **meshery/meshkit** (6), **bell** (5) and **hermes-context-lint** (3).<!--AUTO:this_week:end-->
 
 | | |
 | :-- | :-- |
 | **Focus** | AI evaluation, agent security, resilient payments |
 | **Studying** | Production Engineering with a minor in Computer Science, NIT Tiruchirappalli |
 | **Club** | Blockchain developer at SPIDER R&D, NIT Trichy |
-| **Open source** | <!--AUTO:oss_row:start-->34 merged pull requests across Meshery, Blowhorn, Hermes Agent, keploy, Kestra and x402<!--AUTO:oss_row:end--> |
+| **Open source** | <!--AUTO:oss_row:start-->35 merged pull requests across Meshery, Blowhorn, Hermes Agent, keploy, Kestra and x402<!--AUTO:oss_row:end--> |
 
 <!--AUTO:spotlight:start-->
-> **Project spotlight, changes daily:** [cobot-arm](https://github.com/Shikhyy/cobot-arm)
-> The 3D arm on its website is not an illustration. It is the project's own CAD export, assembled into six working axes.
+> **Project spotlight, changes daily:** [Sangam](https://github.com/Shikhyy/sangam)
+> It measures how you mix Hindi and English, then keeps the agent's replies in the same mix.
 
 <!--AUTO:spotlight:end-->
 
@@ -164,7 +164,7 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
     <td align="center" width="16%">
       <a href="https://github.com/meshery/meshkit/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/meshery.png?size=160" width="56" height="56" alt="Meshery"></a><br>
       <b>Meshery</b><br>
-      <sub>16 merged, 7 open</sub>
+      <sub>17 merged, 6 open</sub>
     </td>
     <td align="center" width="16%">
       <a href="https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/NousResearch.png?size=160" width="56" height="56" alt="Hermes Agent"></a><br>
@@ -212,10 +212,10 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 
 - **Merged** Dec 3: [fix(encoding): avoid JSON overwrite when unmarshaling into yaml.Node](https://github.com/meshery/meshkit/pull/1223) (Meshery)
 - **Merged** Dec 3: [fix(utils): use octal 0o777 mode in TarWriter.Compress](https://github.com/meshery/meshkit/pull/1222) (Meshery)
-- **Open** since Dec 3: [fix(server): drop inherited LoadBalancer fields when overriding broker service type](https://github.com/meshery/meshery/pull/24891) (Meshery)
+- **Merged** Dec 3: [fix(config): avoid panic in Viper.GetKey on missing or non-string keys](https://github.com/meshery/meshkit/pull/1197) (Meshery)
+- **Open** since Dec 3: [fix(server): drop inherited LoadBalancer fields on non-LoadBalancer broker service overrides](https://github.com/meshery/meshery/pull/24891) (Meshery)
 - **Open** since Dec 3: [docs(agents): point delegation references at agent/subagents/](https://github.com/NousResearch/hermes-agent/pull/163303) (Hermes Agent)
 - **Open** since Dec 2: [\[MeshSync\] Bracket IPv6 addresses in published Service URLs](https://github.com/meshery/meshsync/pull/662) (Meshery)
-- **Open** since Dec 2: [\[MeshSync\] Keep a Service's in-cluster URL when its external address is unreachable](https://github.com/meshery/meshsync/pull/661) (Meshery)
 
 <details>
 <summary>All pull requests by project (55)</summary>
@@ -224,12 +224,12 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 **Meshery**
 - [fix(encoding): avoid JSON overwrite when unmarshaling into yaml.Node](https://github.com/meshery/meshkit/pull/1223) (meshkit, merged Dec 3)
 - [fix(utils): use octal 0o777 mode in TarWriter.Compress](https://github.com/meshery/meshkit/pull/1222) (meshkit, merged Dec 3)
-- [fix(server): drop inherited LoadBalancer fields when overriding broker service type](https://github.com/meshery/meshery/pull/24891) (meshery, open since Dec 3)
+- [fix(config): avoid panic in Viper.GetKey on missing or non-string keys](https://github.com/meshery/meshkit/pull/1197) (meshkit, merged Dec 3)
+- [fix(server): drop inherited LoadBalancer fields on non-LoadBalancer broker service overrides](https://github.com/meshery/meshery/pull/24891) (meshery, open since Dec 3)
 - [\[MeshSync\] Bracket IPv6 addresses in published Service URLs](https://github.com/meshery/meshsync/pull/662) (meshsync, open since Dec 2)
 - [\[MeshSync\] Keep a Service's in-cluster URL when its external address is unreachable](https://github.com/meshery/meshsync/pull/661) (meshsync, open since Dec 2)
 - [fix(utils): detect YAML files shorter than 512 bytes](https://github.com/meshery/meshkit/pull/1224) (meshkit, merged Dec 2)
 - [fix(server): return database initialization errors instead of a nil handler](https://github.com/meshery/meshery/pull/24597) (meshery, merged Nov 29)
-- [fix(config): prevent Viper GetKey panics on missing and non-string values](https://github.com/meshery/meshkit/pull/1197) (meshkit, open since Nov 25)
 - [fix(server): add timeout and tracing transport to remote auth client](https://github.com/meshery/meshery/pull/24351) (meshery, open since Nov 25)
 - [fix(registry): guard SourceURL length before indexing version](https://github.com/meshery/meshkit/pull/1187) (meshkit, open since Nov 23)
 - [fix(server): harden provider package download and atomic extraction](https://github.com/meshery/meshery/pull/23574) (meshery, merged Nov 23)
@@ -372,5 +372,5 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <br>
 
 <p align="center">
-  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-03 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
+  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-04 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
 </p>

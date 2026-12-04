@@ -1,5 +1,13 @@
 [
  {
+  "name": "evidence-miner",
+  "pushed": "2026-12-04T06:57:18Z",
+  "lang": "TypeScript",
+  "langs": [
+   "TypeScript"
+  ]
+ },
+ {
   "name": "hermes-context-lint",
   "pushed": "2026-12-03T04:56:56Z",
   "lang": "Python",
@@ -15,14 +23,6 @@
    "TypeScript",
    "Python",
    "Solidity"
-  ]
- },
- {
-  "name": "evidence-miner",
-  "pushed": "2026-12-02T07:09:50Z",
-  "lang": "TypeScript",
-  "langs": [
-   "TypeScript"
   ]
  },
  {
