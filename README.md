@@ -25,7 +25,7 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,600 commit
 - **Write the invariant down, then test it.** Enfeoff states six rules and the on-chain program checks every one of them on every spend.
 - **Ship something you can click.** Many of the projects below have a live demo you can try.
 
-**This week:** <!--AUTO:this_week:start-->23 commits across 8 repositories and 12 pull requests, mostly in **meshery/meshkit** (6), **bell** (5) and **hermes-context-lint** (3).<!--AUTO:this_week:end-->
+**This week:** <!--AUTO:this_week:start-->25 commits across 8 repositories and 12 pull requests, mostly in **bell** (7), **meshery/meshkit** (6) and **hermes-context-lint** (3).<!--AUTO:this_week:end-->
 
 | | |
 | :-- | :-- |
