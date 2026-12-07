@@ -1,6 +1,22 @@
 [
  {
   "owner": "meshery",
+  "repo": "meshery",
+  "title": "[mesheryctl] Validate design import flags and URL schemes",
+  "url": "https://github.com/meshery/meshery/pull/25169",
+  "state": "open",
+  "date": "2026-12-07"
+ },
+ {
+  "owner": "meshery",
+  "repo": "meshery",
+  "title": "[UI] Reset relationship selector model when category changes",
+  "url": "https://github.com/meshery/meshery/pull/25168",
+  "state": "open",
+  "date": "2026-12-07"
+ },
+ {
+  "owner": "meshery",
   "repo": "meshkit",
   "title": "fix(encoding): avoid JSON overwrite when unmarshaling into yaml.Node",
   "url": "https://github.com/meshery/meshkit/pull/1223",
@@ -114,7 +130,7 @@
  {
   "owner": "meshery",
   "repo": "meshery",
-  "title": "fix(server): add timeout and tracing transport to remote auth client",
+  "title": "fix(server): add 30s timeout and tracing to remote auth calls",
   "url": "https://github.com/meshery/meshery/pull/24351",
   "state": "open",
   "date": "2026-11-25"
