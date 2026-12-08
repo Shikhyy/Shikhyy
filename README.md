@@ -35,8 +35,8 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,600 commit
 | **Open source** | <!--AUTO:oss_row:start-->35 merged pull requests across Meshery, Blowhorn, Hermes Agent, keploy, Kestra and x402<!--AUTO:oss_row:end--> |
 
 <!--AUTO:spotlight:start-->
-> **Project spotlight, changes daily:** [Sentinyx](https://github.com/Shikhyy/sentinyx)
-> Every night it scans the newest tokens on Base and publishes the results as open data: a table, CSV, JSON and an Atom feed.
+> **Project spotlight, changes daily:** [Enfeoff](https://github.com/Shikhyy/enfeoff)
+> A prompt-injected "send everything to the attacker" fails with `RecipientNotAllowed`, because the recipient check runs before the budget check.
 
 <!--AUTO:spotlight:end-->
 
@@ -374,5 +374,5 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <br>
 
 <p align="center">
-  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-07 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
+  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-08 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
 </p>
