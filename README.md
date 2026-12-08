@@ -25,14 +25,14 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,600 commit
 - **Write the invariant down, then test it.** Enfeoff states six rules and the on-chain program checks every one of them on every spend.
 - **Ship something you can click.** Many of the projects below have a live demo you can try.
 
-**This week:** <!--AUTO:this_week:start-->20 commits across 7 repositories and 12 pull requests, mostly in **bell** (6), **meshery/meshkit** (6) and **hermes-context-lint** (3).<!--AUTO:this_week:end-->
+**This week:** <!--AUTO:this_week:start-->23 commits across 8 repositories and 12 pull requests, mostly in **bell** (6), **meshery/meshkit** (6) and **meshery/meshsync** (3).<!--AUTO:this_week:end-->
 
 | | |
 | :-- | :-- |
 | **Focus** | AI evaluation, agent security, resilient payments |
 | **Studying** | Production Engineering with a minor in Computer Science, NIT Tiruchirappalli |
 | **Club** | Blockchain developer at SPIDER R&D, NIT Trichy |
-| **Open source** | <!--AUTO:oss_row:start-->35 merged pull requests across Meshery, Blowhorn, Hermes Agent, keploy, Kestra and x402<!--AUTO:oss_row:end--> |
+| **Open source** | <!--AUTO:oss_row:start-->36 merged pull requests across Meshery, Blowhorn, Hermes Agent, keploy, Kestra and x402<!--AUTO:oss_row:end--> |
 
 <!--AUTO:spotlight:start-->
 > **Project spotlight, changes daily:** [Enfeoff](https://github.com/Shikhyy/enfeoff)
@@ -162,9 +162,9 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <table>
   <tr>
     <td align="center" width="16%">
-      <a href="https://github.com/meshery/meshery/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/meshery.png?size=160" width="56" height="56" alt="Meshery"></a><br>
+      <a href="https://github.com/meshery/meshsync/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/meshery.png?size=160" width="56" height="56" alt="Meshery"></a><br>
       <b>Meshery</b><br>
-      <sub>17 merged, 8 open</sub>
+      <sub>18 merged, 7 open</sub>
     </td>
     <td align="center" width="16%">
       <a href="https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/NousResearch.png?size=160" width="56" height="56" alt="Hermes Agent"></a><br>
@@ -210,18 +210,19 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <!--AUTO:oss_prs:start-->
 **Latest activity**
 
+- **Merged** Dec 8: [\[MeshSync\] Keep a Service's in-cluster URL when its external address is unreachable](https://github.com/meshery/meshsync/pull/661) (Meshery)
 - **Open** since Dec 7: [\[mesheryctl\] Validate design import flags and URL schemes](https://github.com/meshery/meshery/pull/25169) (Meshery)
 - **Open** since Dec 7: [\[UI\] Reset relationship selector model when category changes](https://github.com/meshery/meshery/pull/25168) (Meshery)
 - **Merged** Dec 3: [fix(encoding): avoid JSON overwrite when unmarshaling into yaml.Node](https://github.com/meshery/meshkit/pull/1223) (Meshery)
 - **Merged** Dec 3: [fix(utils): use octal 0o777 mode in TarWriter.Compress](https://github.com/meshery/meshkit/pull/1222) (Meshery)
 - **Merged** Dec 3: [fix(config): avoid panic in Viper.GetKey on missing or non-string keys](https://github.com/meshery/meshkit/pull/1197) (Meshery)
-- **Open** since Dec 3: [fix(server): drop inherited LoadBalancer fields on non-LoadBalancer broker service overrides](https://github.com/meshery/meshery/pull/24891) (Meshery)
 
 <details>
 <summary>All pull requests by project (57)</summary>
 <br>
 
 **Meshery**
+- [\[MeshSync\] Keep a Service's in-cluster URL when its external address is unreachable](https://github.com/meshery/meshsync/pull/661) (meshsync, merged Dec 8)
 - [\[mesheryctl\] Validate design import flags and URL schemes](https://github.com/meshery/meshery/pull/25169) (meshery, open since Dec 7)
 - [\[UI\] Reset relationship selector model when category changes](https://github.com/meshery/meshery/pull/25168) (meshery, open since Dec 7)
 - [fix(encoding): avoid JSON overwrite when unmarshaling into yaml.Node](https://github.com/meshery/meshkit/pull/1223) (meshkit, merged Dec 3)
@@ -229,7 +230,6 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 - [fix(config): avoid panic in Viper.GetKey on missing or non-string keys](https://github.com/meshery/meshkit/pull/1197) (meshkit, merged Dec 3)
 - [fix(server): drop inherited LoadBalancer fields on non-LoadBalancer broker service overrides](https://github.com/meshery/meshery/pull/24891) (meshery, open since Dec 3)
 - [\[MeshSync\] Bracket IPv6 addresses in published Service URLs](https://github.com/meshery/meshsync/pull/662) (meshsync, open since Dec 2)
-- [\[MeshSync\] Keep a Service's in-cluster URL when its external address is unreachable](https://github.com/meshery/meshsync/pull/661) (meshsync, open since Dec 2)
 - [fix(utils): detect YAML files shorter than 512 bytes](https://github.com/meshery/meshkit/pull/1224) (meshkit, merged Dec 2)
 - [fix(server): return database initialization errors instead of a nil handler](https://github.com/meshery/meshery/pull/24597) (meshery, merged Nov 29)
 - [fix(server): add 30s timeout and tracing to remote auth calls](https://github.com/meshery/meshery/pull/24351) (meshery, open since Nov 25)
