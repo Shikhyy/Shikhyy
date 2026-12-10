@@ -1,6 +1,38 @@
 [
  {
   "owner": "meshery",
+  "repo": "meshery",
+  "title": "fix(mesheryctl): preserve command context across validators and dashboard",
+  "url": "https://github.com/meshery/meshery/pull/25379",
+  "state": "open",
+  "date": "2026-12-10"
+ },
+ {
+  "owner": "meshery",
+  "repo": "meshery",
+  "title": "fix(mesheryctl): trim whitespace from connection delete ID",
+  "url": "https://github.com/meshery/meshery/pull/25376",
+  "state": "open",
+  "date": "2026-12-10"
+ },
+ {
+  "owner": "meshery",
+  "repo": "meshery",
+  "title": "fix(mesheryctl): trim whitespace from --orgId in workspace list",
+  "url": "https://github.com/meshery/meshery/pull/25375",
+  "state": "open",
+  "date": "2026-12-10"
+ },
+ {
+  "owner": "meshery",
+  "repo": "meshery",
+  "title": "docs: condense AGENTS.md and relocate detail to documentation",
+  "url": "https://github.com/meshery/meshery/pull/23923",
+  "state": "merged",
+  "date": "2026-12-10"
+ },
+ {
+  "owner": "meshery",
   "repo": "meshsync",
   "title": "[MeshSync] Keep a Service's in-cluster URL when its external address is unreachable",
   "url": "https://github.com/meshery/meshsync/pull/661",
@@ -50,7 +82,7 @@
  {
   "owner": "meshery",
   "repo": "meshery",
-  "title": "fix(server): drop inherited LoadBalancer fields on non-LoadBalancer broker service overrides",
+  "title": "fix(server): drop inherited LoadBalancer fields when overriding broker service type",
   "url": "https://github.com/meshery/meshery/pull/24891",
   "state": "open",
   "date": "2026-12-03"
@@ -162,7 +194,7 @@
  {
   "owner": "meshery",
   "repo": "meshkit",
-  "title": "fix(registry): guard SourceURL length before indexing version",
+  "title": "fix(registry): guard SourceURL length before reading version",
   "url": "https://github.com/meshery/meshkit/pull/1187",
   "state": "open",
   "date": "2026-11-23"
@@ -302,14 +334,6 @@
   "url": "https://github.com/blowhorn-ai/tells/pull/87",
   "state": "merged",
   "date": "2026-11-19"
- },
- {
-  "owner": "meshery",
-  "repo": "meshery",
-  "title": "docs: condense AGENTS.md and relocate detail to documentation",
-  "url": "https://github.com/meshery/meshery/pull/23923",
-  "state": "open",
-  "date": "2026-11-18"
  },
  {
   "owner": "x402-foundation",
