@@ -1,19 +1,19 @@
 {
- "commits": 14,
- "prs": 9,
+ "commits": 9,
+ "prs": 4,
  "repos": 4,
  "top": [
   [
    "meshery/meshkit",
-   6
+   3
   ],
   [
    "meshery/meshsync",
-   3
+   2
   ],
   [
    "Shikhyy/bell",
-   3
+   2
   ],
   [
    "Shikhyy/hermes-context-lint",
