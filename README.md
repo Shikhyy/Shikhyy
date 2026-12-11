@@ -25,7 +25,7 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,600 commit
 - **Write the invariant down, then test it.** Enfeoff states six rules and the on-chain program checks every one of them on every spend.
 - **Ship something you can click.** Many of the projects below have a live demo you can try.
 
-**This week:** <!--AUTO:this_week:start-->10 commits across 5 repositories and 7 pull requests, mostly in **meshery/meshkit** (3), **meshery/meshsync** (2) and **bell** (2).<!--AUTO:this_week:end-->
+**This week:** <!--AUTO:this_week:start-->4 commits across 3 repositories and 5 pull requests, mostly in **bell** (2), **meshery/meshery** (1) and **meshery/meshsync** (1).<!--AUTO:this_week:end-->
 
 | | |
 | :-- | :-- |
@@ -35,8 +35,8 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,600 commit
 | **Open source** | <!--AUTO:oss_row:start-->37 merged pull requests across Meshery, Blowhorn, Hermes Agent, keploy, Kestra and x402<!--AUTO:oss_row:end--> |
 
 <!--AUTO:spotlight:start-->
-> **Project spotlight, changes daily:** [OrderBook-DST](https://github.com/Shikhyy/orderbook-dst)
-> Its tasks are modelled on real failures: Knight Capital's roughly $440M loss in 2012, FTX and Alameda in 2022, and the LME nickel halt the same year.
+> **Project spotlight, changes daily:** [Cairnquill](https://github.com/Shikhyy/cairnquill)
+> It doesn't trust its own model. Every number the LLM drafts is re-checked by deterministic SQL against the evidence, and one invented figure blocks the whole draft.
 
 <!--AUTO:spotlight:end-->
 
@@ -228,7 +228,7 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 - [docs: condense AGENTS.md and relocate detail to documentation](https://github.com/meshery/meshery/pull/23923) (meshery, merged Dec 10)
 - [\[MeshSync\] Keep a Service's in-cluster URL when its external address is unreachable](https://github.com/meshery/meshsync/pull/661) (meshsync, merged Dec 8)
 - [\[mesheryctl\] Validate design import flags and URL schemes](https://github.com/meshery/meshery/pull/25169) (meshery, open since Dec 7)
-- [\[UI\] Reset relationship selector model when category changes](https://github.com/meshery/meshery/pull/25168) (meshery, open since Dec 7)
+- [fix(ui): reset relationship selector model when category changes](https://github.com/meshery/meshery/pull/25168) (meshery, open since Dec 7)
 - [fix(encoding): avoid JSON overwrite when unmarshaling into yaml.Node](https://github.com/meshery/meshkit/pull/1223) (meshkit, merged Dec 3)
 - [fix(utils): use octal 0o777 mode in TarWriter.Compress](https://github.com/meshery/meshkit/pull/1222) (meshkit, merged Dec 3)
 - [fix(config): avoid panic in Viper.GetKey on missing or non-string keys](https://github.com/meshery/meshkit/pull/1197) (meshkit, merged Dec 3)
@@ -377,5 +377,5 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <br>
 
 <p align="center">
-  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-10 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
+  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-11 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
 </p>

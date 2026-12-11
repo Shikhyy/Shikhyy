@@ -50,7 +50,7 @@
  {
   "owner": "meshery",
   "repo": "meshery",
-  "title": "[UI] Reset relationship selector model when category changes",
+  "title": "fix(ui): reset relationship selector model when category changes",
   "url": "https://github.com/meshery/meshery/pull/25168",
   "state": "open",
   "date": "2026-12-07"
