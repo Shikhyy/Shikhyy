@@ -35,8 +35,8 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,600 commit
 | **Open source** | <!--AUTO:oss_row:start-->37 merged pull requests across Meshery, Blowhorn, Hermes Agent, keploy, Kestra and x402<!--AUTO:oss_row:end--> |
 
 <!--AUTO:spotlight:start-->
-> **Project spotlight, changes daily:** [Cairnquill](https://github.com/Shikhyy/cairnquill)
-> It doesn't trust its own model. Every number the LLM drafts is re-checked by deterministic SQL against the evidence, and one invented figure blocks the whole draft.
+> **Project spotlight, changes daily:** [wyrmline](https://github.com/Shikhyy/wyrmline)
+> Every core function is a single raw OpenCypher query, because supply-chain risk is fundamentally a graph problem.
 
 <!--AUTO:spotlight:end-->
 
@@ -210,33 +210,33 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <!--AUTO:oss_prs:start-->
 **Latest activity**
 
-- **Open** since Dec 10: [fix(mesheryctl): preserve command context across validators and dashboard](https://github.com/meshery/meshery/pull/25379) (Meshery)
-- **Open** since Dec 10: [fix(mesheryctl): trim whitespace from connection delete ID](https://github.com/meshery/meshery/pull/25376) (Meshery)
+- **Open** since Dec 10: [fix(mesheryctl): preserve Cobra command context in validators and system dashboard](https://github.com/meshery/meshery/pull/25379) (Meshery)
+- **Open** since Dec 10: [fix(mesheryctl): trim whitespace around connection ID in connection delete](https://github.com/meshery/meshery/pull/25376) (Meshery)
 - **Open** since Dec 10: [fix(mesheryctl): trim whitespace from --orgId in workspace list](https://github.com/meshery/meshery/pull/25375) (Meshery)
 - **Merged** Dec 10: [docs: condense AGENTS.md and relocate detail to documentation](https://github.com/meshery/meshery/pull/23923) (Meshery)
 - **Merged** Dec 8: [\[MeshSync\] Keep a Service's in-cluster URL when its external address is unreachable](https://github.com/meshery/meshsync/pull/661) (Meshery)
-- **Open** since Dec 7: [\[mesheryctl\] Validate design import flags and URL schemes](https://github.com/meshery/meshery/pull/25169) (Meshery)
+- **Open** since Dec 7: [fix(mesheryctl): validate design import flags and source paths](https://github.com/meshery/meshery/pull/25169) (Meshery)
 
 <details>
 <summary>All pull requests by project (60)</summary>
 <br>
 
 **Meshery**
-- [fix(mesheryctl): preserve command context across validators and dashboard](https://github.com/meshery/meshery/pull/25379) (meshery, open since Dec 10)
-- [fix(mesheryctl): trim whitespace from connection delete ID](https://github.com/meshery/meshery/pull/25376) (meshery, open since Dec 10)
+- [fix(mesheryctl): preserve Cobra command context in validators and system dashboard](https://github.com/meshery/meshery/pull/25379) (meshery, open since Dec 10)
+- [fix(mesheryctl): trim whitespace around connection ID in connection delete](https://github.com/meshery/meshery/pull/25376) (meshery, open since Dec 10)
 - [fix(mesheryctl): trim whitespace from --orgId in workspace list](https://github.com/meshery/meshery/pull/25375) (meshery, open since Dec 10)
 - [docs: condense AGENTS.md and relocate detail to documentation](https://github.com/meshery/meshery/pull/23923) (meshery, merged Dec 10)
 - [\[MeshSync\] Keep a Service's in-cluster URL when its external address is unreachable](https://github.com/meshery/meshsync/pull/661) (meshsync, merged Dec 8)
-- [\[mesheryctl\] Validate design import flags and URL schemes](https://github.com/meshery/meshery/pull/25169) (meshery, open since Dec 7)
+- [fix(mesheryctl): validate design import flags and source paths](https://github.com/meshery/meshery/pull/25169) (meshery, open since Dec 7)
 - [fix(ui): reset relationship selector model when category changes](https://github.com/meshery/meshery/pull/25168) (meshery, open since Dec 7)
 - [fix(encoding): avoid JSON overwrite when unmarshaling into yaml.Node](https://github.com/meshery/meshkit/pull/1223) (meshkit, merged Dec 3)
 - [fix(utils): use octal 0o777 mode in TarWriter.Compress](https://github.com/meshery/meshkit/pull/1222) (meshkit, merged Dec 3)
 - [fix(config): avoid panic in Viper.GetKey on missing or non-string keys](https://github.com/meshery/meshkit/pull/1197) (meshkit, merged Dec 3)
-- [fix(server): drop inherited LoadBalancer fields when overriding broker service type](https://github.com/meshery/meshery/pull/24891) (meshery, open since Dec 3)
+- [fix(server): drop inherited LoadBalancer-only Broker fields when an override changes the service type](https://github.com/meshery/meshery/pull/24891) (meshery, open since Dec 3)
 - [\[MeshSync\] Bracket IPv6 addresses in published Service URLs](https://github.com/meshery/meshsync/pull/662) (meshsync, open since Dec 2)
 - [fix(utils): detect YAML files shorter than 512 bytes](https://github.com/meshery/meshkit/pull/1224) (meshkit, merged Dec 2)
 - [fix(server): return database initialization errors instead of a nil handler](https://github.com/meshery/meshery/pull/24597) (meshery, merged Nov 29)
-- [fix(server): add 30s timeout and tracing to remote auth calls](https://github.com/meshery/meshery/pull/24351) (meshery, open since Nov 25)
+- [fix(server): add timeout and trace propagation to remote provider auth calls](https://github.com/meshery/meshery/pull/24351) (meshery, open since Nov 25)
 - [fix(registry): guard SourceURL length before reading version](https://github.com/meshery/meshkit/pull/1187) (meshkit, open since Nov 23)
 - [fix(server): harden provider package download and atomic extraction](https://github.com/meshery/meshery/pull/23574) (meshery, merged Nov 23)
 - [fix(server): contain panics in HTTP handlers and auto-registration](https://github.com/meshery/meshery/pull/23988) (meshery, merged Nov 20)
@@ -377,5 +377,5 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <br>
 
 <p align="center">
-  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-11 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
+  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-12 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
 </p>

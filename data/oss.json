@@ -2,7 +2,7 @@
  {
   "owner": "meshery",
   "repo": "meshery",
-  "title": "fix(mesheryctl): preserve command context across validators and dashboard",
+  "title": "fix(mesheryctl): preserve Cobra command context in validators and system dashboard",
   "url": "https://github.com/meshery/meshery/pull/25379",
   "state": "open",
   "date": "2026-12-10"
@@ -10,7 +10,7 @@
  {
   "owner": "meshery",
   "repo": "meshery",
-  "title": "fix(mesheryctl): trim whitespace from connection delete ID",
+  "title": "fix(mesheryctl): trim whitespace around connection ID in connection delete",
   "url": "https://github.com/meshery/meshery/pull/25376",
   "state": "open",
   "date": "2026-12-10"
@@ -42,7 +42,7 @@
  {
   "owner": "meshery",
   "repo": "meshery",
-  "title": "[mesheryctl] Validate design import flags and URL schemes",
+  "title": "fix(mesheryctl): validate design import flags and source paths",
   "url": "https://github.com/meshery/meshery/pull/25169",
   "state": "open",
   "date": "2026-12-07"
@@ -82,7 +82,7 @@
  {
   "owner": "meshery",
   "repo": "meshery",
-  "title": "fix(server): drop inherited LoadBalancer fields when overriding broker service type",
+  "title": "fix(server): drop inherited LoadBalancer-only Broker fields when an override changes the service type",
   "url": "https://github.com/meshery/meshery/pull/24891",
   "state": "open",
   "date": "2026-12-03"
@@ -162,7 +162,7 @@
  {
   "owner": "meshery",
   "repo": "meshery",
-  "title": "fix(server): add 30s timeout and tracing to remote auth calls",
+  "title": "fix(server): add timeout and trace propagation to remote provider auth calls",
   "url": "https://github.com/meshery/meshery/pull/24351",
   "state": "open",
   "date": "2026-11-25"
