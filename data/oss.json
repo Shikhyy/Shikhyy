@@ -1,6 +1,14 @@
 [
  {
   "owner": "meshery",
+  "repo": "meshsync",
+  "title": "[MeshSync] Bracket IPv6 addresses in published Service URLs",
+  "url": "https://github.com/meshery/meshsync/pull/662",
+  "state": "merged",
+  "date": "2026-12-13"
+ },
+ {
+  "owner": "meshery",
   "repo": "meshery",
   "title": "fix(mesheryctl): preserve Cobra command context in validators and system dashboard",
   "url": "https://github.com/meshery/meshery/pull/25379",
@@ -94,14 +102,6 @@
   "url": "https://github.com/NousResearch/hermes-agent/pull/163303",
   "state": "open",
   "date": "2026-12-03"
- },
- {
-  "owner": "meshery",
-  "repo": "meshsync",
-  "title": "[MeshSync] Bracket IPv6 addresses in published Service URLs",
-  "url": "https://github.com/meshery/meshsync/pull/662",
-  "state": "open",
-  "date": "2026-12-02"
  },
  {
   "owner": "meshery",

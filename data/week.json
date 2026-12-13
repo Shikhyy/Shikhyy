@@ -1,18 +1,18 @@
 {
- "commits": 4,
- "prs": 5,
+ "commits": 5,
+ "prs": 6,
  "repos": 3,
  "top": [
+  [
+   "meshery/meshsync",
+   2
+  ],
   [
    "Shikhyy/bell",
    2
   ],
   [
    "meshery/meshery",
-   1
-  ],
-  [
-   "meshery/meshsync",
    1
   ]
  ]

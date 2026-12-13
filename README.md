@@ -25,14 +25,14 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,600 commit
 - **Write the invariant down, then test it.** Enfeoff states six rules and the on-chain program checks every one of them on every spend.
 - **Ship something you can click.** Many of the projects below have a live demo you can try.
 
-**This week:** <!--AUTO:this_week:start-->4 commits across 3 repositories and 5 pull requests, mostly in **bell** (2), **meshery/meshery** (1) and **meshery/meshsync** (1).<!--AUTO:this_week:end-->
+**This week:** <!--AUTO:this_week:start-->5 commits across 3 repositories and 6 pull requests, mostly in **meshery/meshsync** (2), **bell** (2) and **meshery/meshery** (1).<!--AUTO:this_week:end-->
 
 | | |
 | :-- | :-- |
 | **Focus** | AI evaluation, agent security, resilient payments |
 | **Studying** | Production Engineering with a minor in Computer Science, NIT Tiruchirappalli |
 | **Club** | Blockchain developer at SPIDER R&D, NIT Trichy |
-| **Open source** | <!--AUTO:oss_row:start-->37 merged pull requests across Meshery, Blowhorn, Hermes Agent, keploy, Kestra and x402<!--AUTO:oss_row:end--> |
+| **Open source** | <!--AUTO:oss_row:start-->38 merged pull requests across Meshery, Blowhorn, Hermes Agent, keploy, Kestra and x402<!--AUTO:oss_row:end--> |
 
 <!--AUTO:spotlight:start-->
 > **Project spotlight, changes daily:** [Nexus](https://github.com/Shikhyy/Nexus)
@@ -162,9 +162,9 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <table>
   <tr>
     <td align="center" width="16%">
-      <a href="https://github.com/meshery/meshery/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/meshery.png?size=160" width="56" height="56" alt="Meshery"></a><br>
+      <a href="https://github.com/meshery/meshsync/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/meshery.png?size=160" width="56" height="56" alt="Meshery"></a><br>
       <b>Meshery</b><br>
-      <sub>19 merged, 9 open</sub>
+      <sub>20 merged, 8 open</sub>
     </td>
     <td align="center" width="16%">
       <a href="https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/NousResearch.png?size=160" width="56" height="56" alt="Hermes Agent"></a><br>
@@ -210,18 +210,19 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <!--AUTO:oss_prs:start-->
 **Latest activity**
 
+- **Merged** Dec 13: [\[MeshSync\] Bracket IPv6 addresses in published Service URLs](https://github.com/meshery/meshsync/pull/662) (Meshery)
 - **Open** since Dec 10: [fix(mesheryctl): preserve Cobra command context in validators and system dashboard](https://github.com/meshery/meshery/pull/25379) (Meshery)
 - **Open** since Dec 10: [fix(mesheryctl): trim whitespace around connection ID in connection delete](https://github.com/meshery/meshery/pull/25376) (Meshery)
 - **Open** since Dec 10: [fix(mesheryctl): trim whitespace from --orgId in workspace list](https://github.com/meshery/meshery/pull/25375) (Meshery)
 - **Merged** Dec 10: [docs: condense AGENTS.md and relocate detail to documentation](https://github.com/meshery/meshery/pull/23923) (Meshery)
 - **Merged** Dec 8: [\[MeshSync\] Keep a Service's in-cluster URL when its external address is unreachable](https://github.com/meshery/meshsync/pull/661) (Meshery)
-- **Open** since Dec 7: [fix(mesheryctl): validate design import flags and source paths](https://github.com/meshery/meshery/pull/25169) (Meshery)
 
 <details>
 <summary>All pull requests by project (60)</summary>
 <br>
 
 **Meshery**
+- [\[MeshSync\] Bracket IPv6 addresses in published Service URLs](https://github.com/meshery/meshsync/pull/662) (meshsync, merged Dec 13)
 - [fix(mesheryctl): preserve Cobra command context in validators and system dashboard](https://github.com/meshery/meshery/pull/25379) (meshery, open since Dec 10)
 - [fix(mesheryctl): trim whitespace around connection ID in connection delete](https://github.com/meshery/meshery/pull/25376) (meshery, open since Dec 10)
 - [fix(mesheryctl): trim whitespace from --orgId in workspace list](https://github.com/meshery/meshery/pull/25375) (meshery, open since Dec 10)
@@ -233,7 +234,6 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 - [fix(utils): use octal 0o777 mode in TarWriter.Compress](https://github.com/meshery/meshkit/pull/1222) (meshkit, merged Dec 3)
 - [fix(config): avoid panic in Viper.GetKey on missing or non-string keys](https://github.com/meshery/meshkit/pull/1197) (meshkit, merged Dec 3)
 - [fix(server): drop inherited LoadBalancer-only Broker fields when an override changes the service type](https://github.com/meshery/meshery/pull/24891) (meshery, open since Dec 3)
-- [\[MeshSync\] Bracket IPv6 addresses in published Service URLs](https://github.com/meshery/meshsync/pull/662) (meshsync, open since Dec 2)
 - [fix(utils): detect YAML files shorter than 512 bytes](https://github.com/meshery/meshkit/pull/1224) (meshkit, merged Dec 2)
 - [fix(server): return database initialization errors instead of a nil handler](https://github.com/meshery/meshery/pull/24597) (meshery, merged Nov 29)
 - [fix(server): add timeout and trace propagation to remote provider auth calls](https://github.com/meshery/meshery/pull/24351) (meshery, open since Nov 25)
