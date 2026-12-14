@@ -1,19 +1,27 @@
 [
  {
   "owner": "meshery",
+  "repo": "meshkit",
+  "title": "fix(registry): guard SourceURL length before reading version",
+  "url": "https://github.com/meshery/meshkit/pull/1187",
+  "state": "merged",
+  "date": "2026-12-14"
+ },
+ {
+  "owner": "meshery",
+  "repo": "meshery",
+  "title": "fix(mesheryctl): propagate command context in system dashboard and guard nil commands",
+  "url": "https://github.com/meshery/meshery/pull/25379",
+  "state": "merged",
+  "date": "2026-12-14"
+ },
+ {
+  "owner": "meshery",
   "repo": "meshsync",
   "title": "[MeshSync] Bracket IPv6 addresses in published Service URLs",
   "url": "https://github.com/meshery/meshsync/pull/662",
   "state": "merged",
   "date": "2026-12-13"
- },
- {
-  "owner": "meshery",
-  "repo": "meshery",
-  "title": "fix(mesheryctl): preserve Cobra command context in validators and system dashboard",
-  "url": "https://github.com/meshery/meshery/pull/25379",
-  "state": "open",
-  "date": "2026-12-10"
  },
  {
   "owner": "meshery",
@@ -190,14 +198,6 @@
   "url": "https://github.com/blowhorn-ai/blowhorn-site/pull/737",
   "state": "merged",
   "date": "2026-11-24"
- },
- {
-  "owner": "meshery",
-  "repo": "meshkit",
-  "title": "fix(registry): guard SourceURL length before reading version",
-  "url": "https://github.com/meshery/meshkit/pull/1187",
-  "state": "open",
-  "date": "2026-11-23"
  },
  {
   "owner": "meshery",
