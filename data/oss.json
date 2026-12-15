@@ -10,6 +10,14 @@
  {
   "owner": "meshery",
   "repo": "meshery",
+  "title": "fix(server): pin legacy-spelled relationship selector kinds in policies test",
+  "url": "https://github.com/meshery/meshery/pull/25637",
+  "state": "merged",
+  "date": "2026-12-14"
+ },
+ {
+  "owner": "meshery",
+  "repo": "meshery",
   "title": "fix(mesheryctl): propagate command context in system dashboard and guard nil commands",
   "url": "https://github.com/meshery/meshery/pull/25379",
   "state": "merged",
