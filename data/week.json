@@ -1,6 +1,6 @@
 {
- "commits": 109,
- "prs": 6,
+ "commits": 108,
+ "prs": 7,
  "repos": 4,
  "top": [
   [
@@ -17,7 +17,7 @@
   ],
   [
    "meshery/meshsync",
-   2
+   1
   ]
  ]
 }

@@ -25,7 +25,7 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,700 commit
 - **Write the invariant down, then test it.** Enfeoff states six rules and the on-chain program checks every one of them on every spend.
 - **Ship something you can click.** Many of the projects below have a live demo you can try.
 
-**This week:** <!--AUTO:this_week:start-->109 commits across 4 repositories and 6 pull requests, mostly in **repro** (76), **opensource-wrapped** (23) and **meshery/meshery** (8).<!--AUTO:this_week:end-->
+**This week:** <!--AUTO:this_week:start-->108 commits across 4 repositories and 7 pull requests, mostly in **repro** (76), **opensource-wrapped** (23) and **meshery/meshery** (8).<!--AUTO:this_week:end-->
 
 | | |
 | :-- | :-- |
@@ -35,8 +35,8 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,700 commit
 | **Open source** | <!--AUTO:oss_row:start-->41 merged pull requests across Meshery, Blowhorn, Hermes Agent, keploy, Kestra and x402<!--AUTO:oss_row:end--> |
 
 <!--AUTO:spotlight:start-->
-> **Project spotlight, changes daily:** [cobot-arm](https://github.com/Shikhyy/cobot-arm)
-> The 3D arm on its website is not an illustration. It is the project's own CAD export, assembled into six working axes.
+> **Project spotlight, changes daily:** [Sangam](https://github.com/Shikhyy/sangam)
+> It measures how you mix Hindi and English, then keeps the agent's replies in the same mix.
 
 <!--AUTO:spotlight:end-->
 
@@ -162,6 +162,11 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <table>
   <tr>
     <td align="center" width="16%">
+      <a href="https://github.com/keploy/keploy/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/keploy.png?size=160" width="56" height="56" alt="keploy"></a><br>
+      <b>keploy</b><br>
+      <sub>4 merged, 6 open</sub>
+    </td>
+    <td align="center" width="16%">
       <a href="https://github.com/meshery/meshkit/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/meshery.png?size=160" width="56" height="56" alt="Meshery"></a><br>
       <b>Meshery</b><br>
       <sub>23 merged, 6 open</sub>
@@ -180,11 +185,6 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
       <a href="https://github.com/karmada-io/karmada/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/karmada-io.png?size=160" width="56" height="56" alt="karmada-io"></a><br>
       <b>karmada-io</b><br>
       <sub>3 open</sub>
-    </td>
-    <td align="center" width="16%">
-      <a href="https://github.com/keploy/keploy/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/keploy.png?size=160" width="56" height="56" alt="keploy"></a><br>
-      <b>keploy</b><br>
-      <sub>4 merged, 5 open</sub>
     </td>
     <td align="center" width="16%">
       <a href="https://github.com/x402-foundation/x402/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/x402-foundation.png?size=160" width="56" height="56" alt="x402"></a><br>
@@ -210,16 +210,28 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <!--AUTO:oss_prs:start-->
 **Latest activity**
 
+- **Open** since Dec 16: [fix(import): build Postman URLs from parts when raw is missing](https://github.com/keploy/keploy/pull/5665) (keploy)
 - **Merged** Dec 14: [fix(registry): guard SourceURL length before reading version](https://github.com/meshery/meshkit/pull/1187) (Meshery)
 - **Merged** Dec 14: [fix(server): pin legacy-spelled relationship selector kinds in policies test](https://github.com/meshery/meshery/pull/25637) (Meshery)
 - **Merged** Dec 14: [fix(mesheryctl): propagate command context in system dashboard and guard nil commands](https://github.com/meshery/meshery/pull/25379) (Meshery)
 - **Merged** Dec 13: [\[MeshSync\] Bracket IPv6 addresses in published Service URLs](https://github.com/meshery/meshsync/pull/662) (Meshery)
 - **Open** since Dec 10: [fix(mesheryctl): trim whitespace around connection ID in connection delete](https://github.com/meshery/meshery/pull/25376) (Meshery)
-- **Open** since Dec 10: [fix(mesheryctl): trim whitespace from --orgId in workspace list](https://github.com/meshery/meshery/pull/25375) (Meshery)
 
 <details>
-<summary>All pull requests by project (61)</summary>
+<summary>All pull requests by project (62)</summary>
 <br>
+
+**keploy**
+- [fix(import): build Postman URLs from parts when raw is missing](https://github.com/keploy/keploy/pull/5665) (keploy, open since Dec 16)
+- [fix(templates): find an encoded placeholder after text of another width](https://github.com/keploy/keploy/pull/5390) (keploy, open since Nov 22)
+- [fix(report): keep the whole body diff when a value is over 64 KiB](https://github.com/keploy/keploy/pull/5389) (keploy, open since Nov 22)
+- [fix(sanitize): keep a JSON body's numbers and text when it holds a secret](https://github.com/keploy/keploy/pull/5384) (keploy, open since Nov 22)
+- [fix(import): accept a folder variable that is not all strings](https://github.com/keploy/keploy/pull/5382) (keploy, open since Nov 22)
+- [fix(export): list a folder's requests in a fixed order, and drop a null item](https://github.com/keploy/keploy/pull/5326) (keploy, merged Nov 22)
+- [fix: pick the diff's context key in a fixed order](https://github.com/keploy/jsondiff/pull/26) (jsondiff, open since Nov 22)
+- [fix(import): keep the tests of Postman folders that share a name](https://github.com/keploy/keploy/pull/5327) (keploy, merged Nov 21)
+- [fix(normalize): sanitize a set again when normalizing it fails](https://github.com/keploy/keploy/pull/5325) (keploy, merged Nov 21)
+- [test(learn): skip the mount-table zone tests off Linux](https://github.com/keploy/keploy/pull/5321) (keploy, merged Nov 21)
 
 **Meshery**
 - [fix(registry): guard SourceURL length before reading version](https://github.com/meshery/meshkit/pull/1187) (meshkit, merged Dec 14)
@@ -238,7 +250,7 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 - [fix(server): drop inherited LoadBalancer-only Broker fields when an override changes the service type](https://github.com/meshery/meshery/pull/24891) (meshery, open since Dec 3)
 - [fix(utils): detect YAML files shorter than 512 bytes](https://github.com/meshery/meshkit/pull/1224) (meshkit, merged Dec 2)
 - [fix(server): return database initialization errors instead of a nil handler](https://github.com/meshery/meshery/pull/24597) (meshery, merged Nov 29)
-- [fix(server): add timeout and trace propagation to remote provider auth calls](https://github.com/meshery/meshery/pull/24351) (meshery, open since Nov 25)
+- [fix(models): add timeout and trace propagation to remote provider auth calls](https://github.com/meshery/meshery/pull/24351) (meshery, open since Nov 25)
 - [fix(server): harden provider package download and atomic extraction](https://github.com/meshery/meshery/pull/23574) (meshery, merged Nov 23)
 - [fix(server): contain panics in HTTP handlers and auto-registration](https://github.com/meshery/meshery/pull/23988) (meshery, merged Nov 20)
 - [\[Kubernetes\] Do not return a nil kubeconfig for an empty file](https://github.com/meshery/meshkit/pull/1176) (meshkit, merged Nov 17)
@@ -273,17 +285,6 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 - [remediation: treat an empty decisionMatches list like an omitted one](https://github.com/karmada-io/karmada/pull/8125) (open since Nov 26)
 - [karmadactl token: reject a negative --ttl and fix the delete error message](https://github.com/karmada-io/karmada/pull/8120) (open since Nov 25)
 - [Fix panic in RetainServiceAccountFields for secret entries without a name](https://github.com/karmada-io/karmada/pull/8114) (open since Nov 23)
-
-**keploy**
-- [fix(templates): find an encoded placeholder after text of another width](https://github.com/keploy/keploy/pull/5390) (keploy, open since Nov 22)
-- [fix(report): keep the whole body diff when a value is over 64 KiB](https://github.com/keploy/keploy/pull/5389) (keploy, open since Nov 22)
-- [fix(sanitize): keep a JSON body's numbers and text when it holds a secret](https://github.com/keploy/keploy/pull/5384) (keploy, open since Nov 22)
-- [fix(import): accept a folder variable that is not all strings](https://github.com/keploy/keploy/pull/5382) (keploy, open since Nov 22)
-- [fix(export): list a folder's requests in a fixed order, and drop a null item](https://github.com/keploy/keploy/pull/5326) (keploy, merged Nov 22)
-- [fix: pick the diff's context key in a fixed order](https://github.com/keploy/jsondiff/pull/26) (jsondiff, open since Nov 22)
-- [fix(import): keep the tests of Postman folders that share a name](https://github.com/keploy/keploy/pull/5327) (keploy, merged Nov 21)
-- [fix(normalize): sanitize a set again when normalizing it fails](https://github.com/keploy/keploy/pull/5325) (keploy, merged Nov 21)
-- [test(learn): skip the mount-table zone tests off Linux](https://github.com/keploy/keploy/pull/5321) (keploy, merged Nov 21)
 
 **x402**
 - [docs(siwx): define origin canonicalization for domain and uri checks](https://github.com/x402-foundation/x402/pull/4348) (open since Nov 20)
@@ -378,5 +379,5 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <br>
 
 <p align="center">
-  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-15 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
+  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-16 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
 </p>
