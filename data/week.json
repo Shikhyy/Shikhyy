@@ -1,11 +1,11 @@
 {
- "commits": 108,
- "prs": 7,
+ "commits": 97,
+ "prs": 4,
  "repos": 4,
  "top": [
   [
    "Shikhyy/repro",
-   76
+   70
   ],
   [
    "Shikhyy/opensource-wrapped",
@@ -13,7 +13,7 @@
   ],
   [
    "meshery/meshery",
-   8
+   3
   ],
   [
    "meshery/meshsync",
