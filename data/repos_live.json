@@ -1,5 +1,15 @@
 [
  {
+  "name": "drevk",
+  "pushed": "2026-12-19T17:38:32Z",
+  "lang": "Go",
+  "langs": [
+   "Go",
+   "TypeScript",
+   "HTML"
+  ]
+ },
+ {
   "name": "evidence-miner",
   "pushed": "2026-12-17T16:46:03Z",
   "lang": "TypeScript",

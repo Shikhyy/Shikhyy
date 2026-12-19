@@ -19,13 +19,13 @@
 
 I build software that handles money or untrusted input, and then I try to break it. Most of my repos started as hackathon or challenge entries. The ones I keep going back to ask the same question: what should a program be allowed to do when it can't be sure who told it to?
 
-In the last year that has meant <!--AUTO:about_numbers:start-->over 3,700 commits and 56 original repositories<!--AUTO:about_numbers:end-->, from payment agents and prompt-injection scanners to a benchmark for exchange code. A few habits show up in all of them:
+In the last year that has meant <!--AUTO:about_numbers:start-->over 3,700 commits and 57 original repositories<!--AUTO:about_numbers:end-->, from payment agents and prompt-injection scanners to a benchmark for exchange code. A few habits show up in all of them:
 
 - **Measure instead of claiming.** OrderBook-DST has 329 real trials with confidence intervals. Lineage's attack lab runs *your* attack against the real engine.
 - **Write the invariant down, then test it.** Enfeoff states six rules and the on-chain program checks every one of them on every spend.
 - **Ship something you can click.** Many of the projects below have a live demo you can try.
 
-**This week:** <!--AUTO:this_week:start-->78 commits across 4 repositories and 4 pull requests, mostly in **repro** (51), **opensource-wrapped** (23) and **meshery/meshery** (3).<!--AUTO:this_week:end-->
+**This week:** <!--AUTO:this_week:start-->130 commits across 5 repositories and 5 pull requests, mostly in **drevk** (52), **repro** (51) and **opensource-wrapped** (23).<!--AUTO:this_week:end-->
 
 | | |
 | :-- | :-- |
