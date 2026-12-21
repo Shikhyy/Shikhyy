@@ -25,7 +25,7 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,700 commit
 - **Write the invariant down, then test it.** Enfeoff states six rules and the on-chain program checks every one of them on every spend.
 - **Ship something you can click.** Many of the projects below have a live demo you can try.
 
-**This week:** <!--AUTO:this_week:start-->110 commits across 5 repositories and 5 pull requests, mostly in **drevk** (52), **repro** (31) and **opensource-wrapped** (23).<!--AUTO:this_week:end-->
+**This week:** <!--AUTO:this_week:start-->92 commits across 4 repositories and 4 pull requests, mostly in **drevk** (52), **opensource-wrapped** (23) and **repro** (16).<!--AUTO:this_week:end-->
 
 | | |
 | :-- | :-- |
@@ -35,8 +35,8 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,700 commit
 | **Open source** | <!--AUTO:oss_row:start-->41 merged pull requests across Meshery, Blowhorn, Hermes Agent, keploy, Kestra and x402<!--AUTO:oss_row:end--> |
 
 <!--AUTO:spotlight:start-->
-> **Project spotlight, changes daily:** [Enfeoff](https://github.com/Shikhyy/enfeoff)
-> A prompt-injected "send everything to the attacker" fails with `RecipientNotAllowed`, because the recipient check runs before the budget check.
+> **Project spotlight, changes daily:** [ResilientPay](https://github.com/Shikhyy/ResilientPay)
+> A whole payment fits in a 106-byte envelope, which is why sending it over SMS takes two segments instead of four.
 
 <!--AUTO:spotlight:end-->
 
@@ -379,5 +379,5 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <br>
 
 <p align="center">
-  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-20 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
+  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-21 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
 </p>
