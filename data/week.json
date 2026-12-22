@@ -1,23 +1,19 @@
 {
- "commits": 94,
- "prs": 4,
- "repos": 4,
+ "commits": 64,
+ "prs": 3,
+ "repos": 3,
  "top": [
   [
    "Shikhyy/drevk",
    52
   ],
   [
-   "Shikhyy/opensource-wrapped",
-   23
-  ],
-  [
    "Shikhyy/repro",
-   16
+   10
   ],
   [
    "meshery/meshery",
-   3
+   2
   ]
  ]
 }

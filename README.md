@@ -25,7 +25,7 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,700 commit
 - **Write the invariant down, then test it.** Enfeoff states six rules and the on-chain program checks every one of them on every spend.
 - **Ship something you can click.** Many of the projects below have a live demo you can try.
 
-**This week:** <!--AUTO:this_week:start-->94 commits across 4 repositories and 4 pull requests, mostly in **drevk** (52), **opensource-wrapped** (23) and **repro** (16).<!--AUTO:this_week:end-->
+**This week:** <!--AUTO:this_week:start-->64 commits across 3 repositories and 3 pull requests, mostly in **drevk** (52), **repro** (10) and **meshery/meshery** (2).<!--AUTO:this_week:end-->
 
 | | |
 | :-- | :-- |
@@ -35,8 +35,8 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,700 commit
 | **Open source** | <!--AUTO:oss_row:start-->43 merged pull requests across Meshery, Blowhorn, Hermes Agent, keploy, Kestra and x402<!--AUTO:oss_row:end--> |
 
 <!--AUTO:spotlight:start-->
-> **Project spotlight, changes daily:** [ResilientPay](https://github.com/Shikhyy/ResilientPay)
-> A whole payment fits in a 106-byte envelope, which is why sending it over SMS takes two segments instead of four.
+> **Project spotlight, changes daily:** [OrderBook-DST](https://github.com/Shikhyy/orderbook-dst)
+> Its tasks are modelled on real failures: Knight Capital's roughly $440M loss in 2012, FTX and Alameda in 2022, and the LME nickel halt the same year.
 
 <!--AUTO:spotlight:end-->
 
@@ -231,13 +231,13 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 - [fix(mesheryctl): trim whitespace around connection delete ID](https://github.com/meshery/meshery/pull/25376) (meshery, open since Dec 10)
 - [docs: condense AGENTS.md and relocate detail to documentation](https://github.com/meshery/meshery/pull/23923) (meshery, merged Dec 10)
 - [\[MeshSync\] Keep a Service's in-cluster URL when its external address is unreachable](https://github.com/meshery/meshsync/pull/661) (meshsync, merged Dec 8)
-- [fix(mesheryctl): validate design import flags and source URLs](https://github.com/meshery/meshery/pull/25169) (meshery, open since Dec 7)
+- [fix(mesheryctl): harden design import flag and URL validation](https://github.com/meshery/meshery/pull/25169) (meshery, open since Dec 7)
 - [fix(encoding): avoid JSON overwrite when unmarshaling into yaml.Node](https://github.com/meshery/meshkit/pull/1223) (meshkit, merged Dec 3)
 - [fix(utils): use octal 0o777 mode in TarWriter.Compress](https://github.com/meshery/meshkit/pull/1222) (meshkit, merged Dec 3)
 - [fix(config): avoid panic in Viper.GetKey on missing or non-string keys](https://github.com/meshery/meshkit/pull/1197) (meshkit, merged Dec 3)
 - [fix(utils): detect YAML files shorter than 512 bytes](https://github.com/meshery/meshkit/pull/1224) (meshkit, merged Dec 2)
 - [fix(server): return database initialization errors instead of a nil handler](https://github.com/meshery/meshery/pull/24597) (meshery, merged Nov 29)
-- [fix(models): add timeout and trace propagation to remote provider auth calls](https://github.com/meshery/meshery/pull/24351) (meshery, open since Nov 25)
+- [fix(server): bound remote provider auth calls and propagate trace context](https://github.com/meshery/meshery/pull/24351) (meshery, open since Nov 25)
 - [fix(server): harden provider package download and atomic extraction](https://github.com/meshery/meshery/pull/23574) (meshery, merged Nov 23)
 - [fix(server): contain panics in HTTP handlers and auto-registration](https://github.com/meshery/meshery/pull/23988) (meshery, merged Nov 20)
 - [\[Kubernetes\] Do not return a nil kubeconfig for an empty file](https://github.com/meshery/meshkit/pull/1176) (meshkit, merged Nov 17)
@@ -378,5 +378,5 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <br>
 
 <p align="center">
-  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-21 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
+  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-22 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
 </p>

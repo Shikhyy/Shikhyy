@@ -82,7 +82,7 @@
  {
   "owner": "meshery",
   "repo": "meshery",
-  "title": "fix(mesheryctl): validate design import flags and source URLs",
+  "title": "fix(mesheryctl): harden design import flag and URL validation",
   "url": "https://github.com/meshery/meshery/pull/25169",
   "state": "open",
   "date": "2026-12-07"
@@ -178,7 +178,7 @@
  {
   "owner": "meshery",
   "repo": "meshery",
-  "title": "fix(models): add timeout and trace propagation to remote provider auth calls",
+  "title": "fix(server): bound remote provider auth calls and propagate trace context",
   "url": "https://github.com/meshery/meshery/pull/24351",
   "state": "open",
   "date": "2026-11-25"
