@@ -178,7 +178,7 @@
  {
   "owner": "meshery",
   "repo": "meshery",
-  "title": "fix(server): bound remote provider auth calls and propagate trace context",
+  "title": "fix(server): add timeout and tracing to remote auth calls",
   "url": "https://github.com/meshery/meshery/pull/24351",
   "state": "open",
   "date": "2026-11-25"
