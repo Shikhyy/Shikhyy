@@ -25,7 +25,7 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,700 commit
 - **Write the invariant down, then test it.** Enfeoff states six rules and the on-chain program checks every one of them on every spend.
 - **Ship something you can click.** Many of the projects below have a live demo you can try.
 
-**This week:** <!--AUTO:this_week:start-->64 commits across 3 repositories and 3 pull requests, mostly in **drevk** (52), **repro** (10) and **meshery/meshery** (2).<!--AUTO:this_week:end-->
+**This week:** <!--AUTO:this_week:start-->54 commits across 2 repositories and 2 pull requests, mostly in **drevk** (52) and **meshery/meshery** (2).<!--AUTO:this_week:end-->
 
 | | |
 | :-- | :-- |
@@ -35,8 +35,8 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,700 commit
 | **Open source** | <!--AUTO:oss_row:start-->43 merged pull requests across Meshery, Blowhorn, Hermes Agent, keploy, Kestra and x402<!--AUTO:oss_row:end--> |
 
 <!--AUTO:spotlight:start-->
-> **Project spotlight, changes daily:** [OrderBook-DST](https://github.com/Shikhyy/orderbook-dst)
-> Its tasks are modelled on real failures: Knight Capital's roughly $440M loss in 2012, FTX and Alameda in 2022, and the LME nickel halt the same year.
+> **Project spotlight, changes daily:** [Cairnquill](https://github.com/Shikhyy/cairnquill)
+> It doesn't trust its own model. Every number the LLM drafts is re-checked by deterministic SQL against the evidence, and one invented figure blocks the whole draft.
 
 <!--AUTO:spotlight:end-->
 
@@ -378,5 +378,5 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <br>
 
 <p align="center">
-  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-22 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
+  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-23 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
 </p>
