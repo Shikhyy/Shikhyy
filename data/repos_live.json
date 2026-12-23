@@ -114,6 +114,16 @@
   ]
  },
  {
+  "name": "sangam",
+  "pushed": "2026-11-08T12:11:10Z",
+  "lang": "TypeScript",
+  "langs": [
+   "TypeScript",
+   "CSS",
+   "JavaScript"
+  ]
+ },
+ {
   "name": "enfeoff",
   "pushed": "2026-11-07T22:29:00Z",
   "lang": "TypeScript",
