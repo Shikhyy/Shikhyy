@@ -2,6 +2,22 @@
  {
   "owner": "meshery",
   "repo": "meshery",
+  "title": "feat(mesheryctl): add --dry-run and --prune flags to registry publish",
+  "url": "https://github.com/meshery/meshery/pull/26639",
+  "state": "open",
+  "date": "2026-12-24"
+ },
+ {
+  "owner": "meshery",
+  "repo": "meshery",
+  "title": "fix(server): guard nil context, provider, and credential in DefaultConnectAction",
+  "url": "https://github.com/meshery/meshery/pull/26638",
+  "state": "open",
+  "date": "2026-12-24"
+ },
+ {
+  "owner": "meshery",
+  "repo": "meshery",
   "title": "fix(mesheryctl): trim whitespace from --orgId in workspace list",
   "url": "https://github.com/meshery/meshery/pull/25375",
   "state": "merged",

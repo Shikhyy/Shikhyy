@@ -25,7 +25,7 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,800 commit
 - **Write the invariant down, then test it.** Enfeoff states six rules and the on-chain program checks every one of them on every spend.
 - **Ship something you can click.** Many of the projects below have a live demo you can try.
 
-**This week:** <!--AUTO:this_week:start-->54 commits across 2 repositories and 2 pull requests, mostly in **drevk** (52) and **meshery/meshery** (2).<!--AUTO:this_week:end-->
+**This week:** <!--AUTO:this_week:start-->54 commits across 2 repositories and 3 pull requests, mostly in **drevk** (52) and **meshery/meshery** (2).<!--AUTO:this_week:end-->
 
 | | |
 | :-- | :-- |
@@ -35,8 +35,8 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,800 commit
 | **Open source** | <!--AUTO:oss_row:start-->43 merged pull requests across Meshery, Blowhorn, Hermes Agent, keploy, Kestra and x402<!--AUTO:oss_row:end--> |
 
 <!--AUTO:spotlight:start-->
-> **Project spotlight, changes daily:** [Cairnquill](https://github.com/Shikhyy/cairnquill)
-> It doesn't trust its own model. Every number the LLM drafts is re-checked by deterministic SQL against the evidence, and one invented figure blocks the whole draft.
+> **Project spotlight, changes daily:** [wyrmline](https://github.com/Shikhyy/wyrmline)
+> Every core function is a single raw OpenCypher query, because supply-chain risk is fundamentally a graph problem.
 
 <!--AUTO:spotlight:end-->
 
@@ -164,7 +164,7 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
     <td align="center" width="16%">
       <a href="https://github.com/meshery/meshery/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/meshery.png?size=160" width="56" height="56" alt="Meshery"></a><br>
       <b>Meshery</b><br>
-      <sub>25 merged, 3 open</sub>
+      <sub>25 merged, 5 open</sub>
     </td>
     <td align="center" width="16%">
       <a href="https://github.com/keploy/keploy/pulls?q=is%3Apr+author%3AShikhyy"><img src="https://github.com/keploy.png?size=160" width="56" height="56" alt="keploy"></a><br>
@@ -210,18 +210,20 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <!--AUTO:oss_prs:start-->
 **Latest activity**
 
+- **Open** since Dec 24: [feat(mesheryctl): add --dry-run and --prune flags to registry publish](https://github.com/meshery/meshery/pull/26639) (Meshery)
+- **Open** since Dec 24: [fix(server): guard nil context, provider, and credential in DefaultConnectAction](https://github.com/meshery/meshery/pull/26638) (Meshery)
 - **Merged** Dec 21: [fix(mesheryctl): trim whitespace from --orgId in workspace list](https://github.com/meshery/meshery/pull/25375) (Meshery)
 - **Merged** Dec 21: [fix(server): drop inherited LoadBalancer-only broker fields on type override](https://github.com/meshery/meshery/pull/24891) (Meshery)
 - **Open** since Dec 16: [fix(import): build Postman URLs from parts when raw is missing](https://github.com/keploy/keploy/pull/5665) (keploy)
 - **Merged** Dec 14: [fix(registry): guard SourceURL length before reading version](https://github.com/meshery/meshkit/pull/1187) (Meshery)
-- **Merged** Dec 14: [fix(server): pin legacy-spelled relationship selector kinds in policies test](https://github.com/meshery/meshery/pull/25637) (Meshery)
-- **Merged** Dec 14: [fix(mesheryctl): propagate command context in system dashboard and guard nil commands](https://github.com/meshery/meshery/pull/25379) (Meshery)
 
 <details>
-<summary>All pull requests by project (61)</summary>
+<summary>All pull requests by project (63)</summary>
 <br>
 
 **Meshery**
+- [feat(mesheryctl): add --dry-run and --prune flags to registry publish](https://github.com/meshery/meshery/pull/26639) (meshery, open since Dec 24)
+- [fix(server): guard nil context, provider, and credential in DefaultConnectAction](https://github.com/meshery/meshery/pull/26638) (meshery, open since Dec 24)
 - [fix(mesheryctl): trim whitespace from --orgId in workspace list](https://github.com/meshery/meshery/pull/25375) (meshery, merged Dec 21)
 - [fix(server): drop inherited LoadBalancer-only broker fields on type override](https://github.com/meshery/meshery/pull/24891) (meshery, merged Dec 21)
 - [fix(registry): guard SourceURL length before reading version](https://github.com/meshery/meshkit/pull/1187) (meshkit, merged Dec 14)
@@ -378,5 +380,5 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <br>
 
 <p align="center">
-  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-23 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
+  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-24 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
 </p>
