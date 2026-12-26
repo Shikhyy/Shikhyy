@@ -25,7 +25,7 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,800 commit
 - **Write the invariant down, then test it.** Enfeoff states six rules and the on-chain program checks every one of them on every spend.
 - **Ship something you can click.** Many of the projects below have a live demo you can try.
 
-**This week:** <!--AUTO:this_week:start-->54 commits across 2 repositories and 3 pull requests, mostly in **drevk** (52) and **meshery/meshery** (2).<!--AUTO:this_week:end-->
+**This week:** <!--AUTO:this_week:start-->48 commits across 2 repositories and 3 pull requests, mostly in **drevk** (46) and **meshery/meshery** (2).<!--AUTO:this_week:end-->
 
 | | |
 | :-- | :-- |
@@ -35,8 +35,8 @@ In the last year that has meant <!--AUTO:about_numbers:start-->over 3,800 commit
 | **Open source** | <!--AUTO:oss_row:start-->43 merged pull requests across Meshery, Blowhorn, Hermes Agent, keploy, Kestra and x402<!--AUTO:oss_row:end--> |
 
 <!--AUTO:spotlight:start-->
-> **Project spotlight, changes daily:** [Nexus](https://github.com/Shikhyy/Nexus)
-> It is my biggest repo by commit count: a 3D human and AI co-evolution engine with a fleet of agents behind it.
+> **Project spotlight, changes daily:** [GOSSIP](https://github.com/Shikhyy/GOSSIP)
+> You bet on an exact value on a Gaussian curve instead of yes or no, so a four-sigma surprise can pay around 1,000x.
 
 <!--AUTO:spotlight:end-->
 
@@ -380,5 +380,5 @@ Also on the profile: [Apex](https://github.com/Shikhyy/Apex), a four-agent DeFi 
 <br>
 
 <p align="center">
-  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-25 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
+  <sub>The numbers, open source activity, recent repositories, language chart and contribution graphics refresh automatically every six hours through a GitHub Action running <code>scripts/update.py</code>. <!--AUTO:updated:start-->Last updated 2026-12-26 UTC<!--AUTO:updated:end--> All repositories are on the <a href="https://github.com/Shikhyy?tab=repositories">repositories tab</a>.</sub>
 </p>
